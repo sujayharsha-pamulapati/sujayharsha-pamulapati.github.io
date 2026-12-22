@@ -1,0 +1,719 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sujay Harsha Pamulapati | Civil and Transportation Engineering</title>
+<meta name="description" content="Portfolio of Sujay Harsha Pamulapati, civil engineering graduate student at UMass Lowell: transportation projects, internships and resume.">
+<meta name="author" content="Sujay Harsha Pamulapati">
+<meta property="og:title" content="Sujay Harsha Pamulapati | Civil and Transportation Engineering">
+<meta property="og:description" content="Civil engineering graduate student at UMass Lowell, focused on transportation. Projects, internships and resume.">
+<meta property="og:image" content="https://sujayharsha-pamulapati.github.io/img/share.png">
+<meta property="og:url" content="https://sujayharsha-pamulapati.github.io/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://sujayharsha-pamulapati.github.io/">
+<style>
+@font-face{font-family:Archivo;src:url(fonts/archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+@font-face{font-family:Inter;src:url(fonts/inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{--bg:#0a2c55;--bg2:#0d3766;--ink:#fff;--soft:#b3c9e2;--line:#2b568a;--ln2:#3d6799;--ln3:#6d92bd;--clay:#0b3160;--soil:#113b6c;--h1:#3a669b;--water:#0f5f8f;--hv:#d4ff5a;--pad:clamp(18px,2.6vw,36px)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3,.big{font-family:Archivo,Inter,sans-serif;font-weight:800;line-height:.92;margin:0;letter-spacing:-.02em;text-transform:uppercase}
+a{color:inherit}img{display:block;max-width:100%}
+::selection{background:var(--hv);color:var(--bg)}
+.hv{color:var(--hv)}
+.sta{font:600 12px/1 Inter,sans-serif;letter-spacing:.18em;color:var(--hv);text-transform:uppercase}
+section{padding:clamp(70px,10vw,140px) var(--pad)}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:focus-visible{outline:2px solid var(--hv);outline-offset:3px}
+
+/* ---------- gate ---------- */
+#gate{position:fixed;inset:0;z-index:50;background:var(--bg);display:grid;place-items:center;cursor:pointer;overflow:hidden}
+#gate .lines{display:grid;justify-items:center;gap:clamp(6px,2vh,26px);text-align:center}
+#gate .big{font-size:clamp(54px,13vw,210px);font-stretch:112%;transition:transform .9s cubic-bezier(.7,0,.2,1),opacity .6s}
+#gate .mid{color:var(--hv);min-height:1em}
+#gate .hint{position:absolute;bottom:28px;left:0;right:0;text-align:center;color:var(--soft);font-size:13px;letter-spacing:.2em;text-transform:uppercase}
+#gate .road{position:absolute;left:0;right:0;top:50%;height:6px;transform:translateY(-50%) scaleX(0);transform-origin:left;background:repeating-linear-gradient(90deg,var(--hv) 0 60px,transparent 60px 100px);transition:transform .7s cubic-bezier(.7,0,.2,1)}
+#gate.go .road{transform:translateY(-50%) scaleX(1)}
+#gate.go .l1{transform:translateY(-120vh)}#gate.go .l3{transform:translateY(120vh)}#gate.go .mid{opacity:0}
+#gate.gone{transition:opacity .5s .55s;opacity:0;pointer-events:none}
+.cursorword{display:inline-block;width:.08em;height:.8em;background:var(--hv);margin-left:.04em;vertical-align:-.02em;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+
+/* ---------- nav ---------- */
+nav{position:fixed;top:0;left:0;right:0;z-index:20;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:18px var(--pad);mix-blend-mode:difference}
+nav a{font:800 18px/1 Archivo,sans-serif;text-transform:uppercase;text-decoration:none;letter-spacing:.01em}
+nav a:hover{color:var(--hv)}
+nav .c{text-align:center}nav .r{text-align:right}
+
+/* ---------- hero ---------- */
+#top{min-height:100vh;display:grid;align-content:end;padding-top:110px;padding-bottom:var(--pad)}
+.name{font-size:clamp(56px,11.5vw,200px);font-stretch:110%}
+.name span{display:block}
+.hero-row{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) auto;gap:var(--pad);align-items:end;margin-top:clamp(26px,4vw,50px)}
+.hero-row p{margin:0;font-size:clamp(17px,1.5vw,21px);font-weight:500;max-width:40ch}
+.facts{display:grid;grid-template-columns:repeat(2,auto);gap:14px 34px;justify-content:start}
+.facts b{display:block;font:800 clamp(28px,3vw,40px)/1 Archivo,sans-serif;color:var(--hv)}
+.facts span{font-size:13px;color:var(--soft)}
+.photo{border-radius:50%;width:clamp(130px,14vw,200px);aspect-ratio:1;object-fit:cover;transition:filter .4s}
+
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 22px;border:2px solid var(--ink);font:800 15px/1 Archivo,sans-serif;text-transform:uppercase;text-decoration:none;letter-spacing:.03em;transition:background .2s,color .2s,border-color .2s}
+.btn:hover,.btn.solid{background:var(--hv);color:var(--bg);border-color:var(--hv)}
+.btn.solid:hover{background:#fff;border-color:#fff}
+.ruler{margin-top:4px;border-top:2px solid var(--ink);display:flex;justify-content:space-between;padding-top:10px}
+.ruler span{font:600 12px/1 Inter,sans-serif;letter-spacing:.14em;color:var(--soft);position:relative}
+.ruler span::before{content:"";position:absolute;left:0;top:-12px;width:2px;height:10px;background:var(--ink)}
+.ruler span:last-child::before{left:auto;right:0}
+
+/* ---------- tape ---------- */
+.tape{background:var(--hv);color:var(--bg);overflow:hidden;white-space:nowrap;transform:rotate(-2deg);margin:20px -20px;padding:14px 0}
+.tape div{display:inline-block;font:800 clamp(20px,2.4vw,32px)/1 Archivo,sans-serif;text-transform:uppercase;animation:tape 38s linear infinite}
+.tape i{font-style:normal;margin:0 .7em}
+@keyframes tape{to{transform:translateX(-50%)}}
+
+/* ---------- projects index ---------- */
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:clamp(30px,5vw,60px)}
+.sec-head h2{font-size:clamp(48px,9vw,150px);font-stretch:110%}
+.sec-head p{max-width:40ch;color:var(--soft);margin:0}
+.plist{border-top:2px solid var(--ink)}
+.prow{display:grid;grid-template-columns:70px minmax(0,1fr) auto;gap:20px;align-items:center;width:100%;text-align:left;padding:clamp(18px,2.4vw,30px) 0;border-bottom:2px solid var(--line);transition:color .2s,padding .3s}
+.prow .no{font:600 13px/1 Inter,sans-serif;letter-spacing:.14em;color:var(--soft)}
+.prow h3{font-size:clamp(30px,5.4vw,86px);font-stretch:105%}
+.prow .course{display:block;margin-top:12px;font:600 14px/1.3 Inter,sans-serif;letter-spacing:.06em;color:var(--hv);text-transform:none}
+.prow .meta{font-size:14px;color:var(--soft);text-align:right;max-width:24ch}
+.prow .arrow{display:inline-block;font:800 28px/1 Archivo,Inter,sans-serif;transition:transform .3s}
+.prow:hover,.prow:focus-visible{color:var(--hv);padding-left:16px}
+.prow:hover .arrow{transform:translateX(8px)}
+#peek{position:fixed;z-index:15;width:340px;aspect-ratio:4/3;pointer-events:none;opacity:0;transform:translate(-50%,-50%) scale(.85);transition:opacity .25s,transform .25s;background:#111 center/cover no-repeat;border:2px solid var(--hv)}
+#peek.on{opacity:1;transform:translate(-50%,-50%) scale(1)}
+
+/* ---------- project view ---------- */
+#view{position:fixed;inset:0;z-index:40;background:var(--bg);overflow-y:auto;transform:translateY(100%);transition:transform .7s cubic-bezier(.7,0,.2,1);visibility:hidden}
+#view.open{transform:none;visibility:visible}
+.vbar{position:sticky;top:0;z-index:2;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:18px var(--pad);background:var(--bg)}
+.vbar button{justify-self:start;font:800 18px/1 Archivo,Inter,sans-serif;text-transform:uppercase}
+.vbar button:hover{color:var(--hv)}
+.vbar .c{text-align:center;font:600 13px/1 Inter,sans-serif;letter-spacing:.18em;color:var(--soft)}
+.vbar .r{justify-self:end}
+.vbody{padding:0 var(--pad) 90px}
+.vtitle{font-size:clamp(44px,8.5vw,140px);font-stretch:108%;margin:clamp(10px,3vw,40px) 0 clamp(24px,3vw,40px)}
+.stage{position:relative;background:var(--bg2);border:1px solid var(--line)}
+.stage img{width:100%;max-height:78vh;object-fit:contain;background:#fff;cursor:zoom-in}
+.stage .cap{display:flex;justify-content:space-between;gap:16px;padding:12px 2px 0;color:var(--soft);font-size:14px}
+.thumbs{display:flex;gap:10px;margin-top:14px;flex-wrap:wrap}
+.thumbs button{width:96px;aspect-ratio:4/3;background:#fff center/cover;border:2px solid transparent;opacity:.55;transition:opacity .2s,border-color .2s}
+.thumbs button[aria-current=true],.thumbs button:hover{opacity:1;border-color:var(--hv)}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,6vw,110px);margin-top:clamp(34px,5vw,60px);font-weight:600;font-size:clamp(17px,1.4vw,20px);line-height:1.35}
+.cols p{margin:0 0 1em}
+.cols ul{list-style:none;margin:0;padding:0}
+.cols li{padding:10px 0;border-bottom:1px solid var(--line)}
+.cols li b{color:var(--hv);font-family:Archivo,Inter,sans-serif;font-weight:800;font-size:1.25em;margin-right:.35em}
+.cols h4{font:600 12px/1 Inter,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--hv);margin:0 0 14px}
+.credits{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-top:clamp(40px,6vw,80px);padding-top:18px;border-top:2px solid var(--ink);font-weight:700}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.tags span{border:1px solid var(--ln2);padding:6px 12px;font-size:13px;font-weight:500}
+.honest{border:2px solid var(--hv);padding:16px 20px;margin-bottom:30px;font-size:16px;max-width:900px}.honest b{color:var(--hv)}
+.vnote{display:inline-block;margin-bottom:24px;padding:8px 14px;background:var(--hv);color:var(--bg);font:700 13px/1.3 Inter,sans-serif}
+.certbtn{margin-top:14px;display:inline-flex;align-items:center;gap:8px;border:1px solid var(--ln3);padding:8px 14px;font:700 13px/1 Inter,sans-serif;text-transform:uppercase;letter-spacing:.08em}
+.certbtn:hover{border-color:var(--hv);color:var(--hv)}
+.certs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:0 30px;margin-top:clamp(50px,7vw,90px);border-top:2px solid var(--ink)}
+.certs div{padding:16px 0;border-bottom:1px solid var(--line)}
+.certs b{display:block;font:800 19px/1.15 Archivo,Inter,sans-serif;text-transform:uppercase}
+.certs span{color:var(--soft);font-size:14px}
+.route{background:var(--bg2);border:1px solid var(--line);padding:clamp(24px,5vw,70px)}
+.route svg{width:100%;height:auto}
+.note{color:var(--soft);font-size:13px;font-weight:500}
+#zoom{position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.94);display:none;place-items:center;padding:20px;cursor:zoom-out}
+#zoom.on{display:grid}
+#zoom img{max-height:94vh;max-width:96vw;object-fit:contain;background:#fff}
+
+/* ---------- experience ---------- */
+.xp{position:relative;padding-left:clamp(40px,7vw,110px)}
+.xp::before{content:"";position:absolute;left:clamp(12px,2.5vw,40px);top:0;bottom:0;width:4px;background:repeating-linear-gradient(180deg,var(--hv) 0 40px,transparent 40px 70px)}
+.job{position:relative;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:20px 50px;padding:28px 0;border-bottom:1px solid var(--line)}
+.job::before{content:"";position:absolute;left:calc(-1 * clamp(40px,7vw,110px) + clamp(12px,2.5vw,40px) - 7px);top:36px;width:18px;height:18px;background:var(--bg);border:3px solid var(--hv);border-radius:50%}
+.job .sta{display:block;margin-bottom:10px}
+.job h3{font-size:clamp(26px,3.2vw,46px);font-stretch:100%}
+.job .where{color:var(--soft);margin-top:8px;font-weight:500}
+.job ul{margin:0;padding-left:18px;color:#d6d6d6}
+.job li{margin-bottom:6px}
+
+/* ---------- skills ---------- */
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:0;border-top:2px solid var(--ink)}
+.skills div{padding:24px 24px 24px 0;border-bottom:1px solid var(--line)}
+.skills h3{font-size:22px;margin-bottom:12px;color:var(--hv)}
+.skills p{margin:0;color:#d6d6d6}
+.learning{margin-top:30px;font:800 clamp(22px,3vw,40px)/1.1 Archivo,Inter,sans-serif;text-transform:uppercase}
+.learning span{color:var(--soft)}
+.edu{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:24px;margin-top:clamp(50px,7vw,90px)}
+.edu div{border-top:2px solid var(--ink);padding-top:16px}
+.edu b{display:block;font:800 clamp(22px,2.4vw,32px)/1.05 Archivo,Inter,sans-serif;text-transform:uppercase;margin-bottom:8px}
+.edu span{color:var(--soft)}
+
+/* ---------- contact ---------- */
+#contact{padding-bottom:50px}
+.talk{font-size:clamp(70px,17vw,300px);font-stretch:115%;color:var(--hv);line-height:.85}
+.cgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(30px,6vw,90px);margin-top:clamp(30px,5vw,60px)}
+.links a,.links div{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:18px 0;border-bottom:2px solid var(--line);text-decoration:none;font:800 clamp(18px,1.8vw,24px)/1.2 Archivo,Inter,sans-serif}
+.links a:hover{color:var(--hv)}
+.links span{font:600 12px/1.6 Inter,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--soft)}
+form{display:grid;gap:16px}
+label{font:600 12px/1 Inter,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--soft)}
+input,textarea{width:100%;margin-top:8px;background:transparent;border:0;border-bottom:2px solid var(--ln2);color:#fff;font:500 18px/1.4 Inter,sans-serif;padding:10px 0}
+input:focus,textarea:focus{outline:none;border-color:var(--hv)}
+textarea{min-height:120px;resize:vertical}
+.hp{position:absolute;left:-9999px}
+#fmsg{min-height:1.4em;font-weight:600;color:var(--hv);margin:0}
+footer{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:22px var(--pad);border-top:2px solid var(--line);color:var(--soft);font-size:13px}
+
+:root{--grid:rgba(255,255,255,.07)}
+body{background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:48px 48px}
+#top{position:relative}
+.xsec{display:block;width:100%;height:auto;margin-top:clamp(30px,5vw,60px);pointer-events:none}
+.sec-head h2{position:relative;padding-bottom:18px}
+.sec-head h2::after{content:"";position:absolute;left:0;right:0;bottom:0;height:12px;background:linear-gradient(var(--soft),var(--soft)) center/100% 1.5px no-repeat,linear-gradient(var(--soft),var(--soft)) left/1.5px 100% no-repeat,linear-gradient(var(--soft),var(--soft)) right/1.5px 100% no-repeat;opacity:.6}
+.caps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));border-top:2px solid var(--ink);border-left:1px solid var(--line)}
+.cap{padding:26px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);transition:background .25s}
+.cap:hover{background:var(--bg2)}
+.cap svg{width:52px;height:52px;fill:none;stroke:var(--hv);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;margin-bottom:18px}
+.cap h3{font-size:clamp(24px,2.4vw,32px);margin-bottom:10px}
+.cap p{margin:0 0 14px;color:#d6d6d6}
+.cap span{font:600 12px/1 Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--soft)}
+.tblock{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:0;padding:0;margin:0 var(--pad) var(--pad);border:2px solid var(--ink)}
+.tblock div{padding:12px 14px;border-right:1px solid var(--ln2);font:800 15px/1.2 Archivo,Inter,sans-serif;text-transform:uppercase;color:#fff}
+.tblock div:nth-child(6){border-right:0}
+.tblock span{display:block;font:600 10px/1 Inter,sans-serif;letter-spacing:.16em;color:var(--soft);margin-bottom:6px}
+.tblock p{grid-column:1/-1;margin:0;padding:10px 14px;border-top:1px solid var(--ln2);font-size:12px;color:var(--soft)}
+@media(max-width:900px){.tblock{grid-template-columns:repeat(2,minmax(0,1fr))}.tblock div{border-bottom:1px solid var(--ln2)}}
+#layers{padding:0}
+.lay-wrap{position:relative}
+.lay-sticky{min-height:100vh;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,4vw,60px);align-items:center;padding:70px var(--pad) 30px}
+.lay-text h2{font-size:clamp(44px,6.4vw,104px);font-stretch:108%;margin:14px 0 14px}
+.lay-intro{color:var(--soft);margin:0 0 18px;max-width:40ch}
+.lay-list{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
+.lay-list li{cursor:pointer;padding:9px 0;border-bottom:1px solid var(--line);color:#5a5a5a;font-size:14px;line-height:1.35;transition:color .4s}
+.lay-list li span{display:block;font:600 11px/1 Inter,sans-serif;letter-spacing:.16em;text-transform:uppercase;margin-bottom:4px}
+.lay-list li b{font:800 18px/1.1 Archivo,Inter,sans-serif;text-transform:uppercase;margin-right:8px}
+.lay-list li.on{color:#d6d6d6}.lay-list li.on span{color:var(--hv)}.lay-list li.on b{color:#fff}
+.lay-list li.cur{color:#fff}
+.lay-list a{color:var(--hv)}
+.lay-svg{width:100%;max-height:80vh;cursor:pointer}
+.lay-ctrl{display:flex;align-items:center;gap:18px;margin-top:22px;flex-wrap:wrap}
+.lay-ctrl span{font:600 12px/1 Inter,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--soft)}
+.lay-hint{animation:pulse 1.6s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.35}}
+.lyr{opacity:0;transform:translateY(-120px);transition:opacity .6s,transform .7s cubic-bezier(.2,.8,.2,1)}
+.lyr.on{opacity:1;transform:none}
+.xsec .draw{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 2.2s ease forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+@media(max-width:900px){.lay-sticky{grid-template-columns:1fr;grid-template-rows:auto auto;align-content:center;gap:10px;padding-top:78px}.lay-svg{max-height:34vh;order:-1}.lay-ctrl{margin-top:12px}.lay-text h2{font-size:40px;margin:8px 0}.lay-intro{display:none}.lay-list li{padding:6px 0;font-size:12.5px}.lay-list li b{font-size:15px}}
+
+.reveal{opacity:0;transform:translateY(40px);transition:opacity .9s,transform .9s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+
+@media(max-width:900px){
+ .hero-row{grid-template-columns:1fr auto}.hero-row .facts{grid-column:1/-1;grid-row:2}
+ .cols,.job,.cgrid{grid-template-columns:1fr}
+ .prow{grid-template-columns:44px minmax(0,1fr) auto}.prow .course{display:block;margin-top:12px;font:600 14px/1.3 Inter,sans-serif;letter-spacing:.06em;color:var(--hv);text-transform:none}
+.prow .meta{display:none}
+ #peek{display:none}
+ nav a{font-size:15px}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+
+/* ---------- civil drawing set ---------- */
+#gate,#contact{background:var(--bg) url(img/contours.svg) center/cover}
+#gate .big{line-height:.9;font-size:clamp(46px,12vw,196px)}
+.sheet{position:absolute;inset:14px;border:2px solid #5a5a5a}
+.sheet::after{content:"";position:absolute;inset:22px;border:1px solid var(--ln2)}
+.sheet i,.sheet b{position:absolute;font:600 12px/22px Inter,sans-serif;color:#c2d2e4;font-style:normal;transform:translateX(-50%)}
+.sheet i{top:0}.sheet b{left:11px;transform:translate(-50%,-50%)}
+.north{position:absolute;right:44px;top:44px;width:54px;fill:none;stroke:#cfcfcf;stroke-width:2;z-index:1}
+.north path{fill:var(--hv);stroke:none}.north text{fill:#fff;stroke:none;font:800 13px Archivo,sans-serif;text-anchor:middle}
+#gate .hint{bottom:56px;color:#c2d2e4}
+nav{display:flex;justify-content:space-between;mix-blend-mode:normal;background:var(--bg);border-bottom:1px solid var(--line);padding:16px var(--pad)}
+nav a{font-size:16px}
+html{scroll-padding-top:52px}
+.name{font-size:clamp(46px,10.6vw,186px)}
+.scene-box{margin:clamp(30px,5vw,60px) calc(-1*var(--pad)) 0;overflow-x:auto;scrollbar-width:none}
+.scene-box::-webkit-scrollbar{display:none}
+.scene{display:block;width:100%;min-width:980px;height:auto}
+.scene .lb{fill:#c2d2e4;font:600 14px Inter,sans-serif;letter-spacing:2px}
+.hot{cursor:pointer;outline:none}
+.hot .b{fill:var(--bg);stroke:var(--hv);stroke-width:3;transition:fill .2s}
+.hot .n{fill:var(--hv);font:800 21px Archivo,sans-serif;text-anchor:middle}
+.hot .t{fill:#fff;font:800 17px Archivo,sans-serif;letter-spacing:.5px;paint-order:stroke;stroke:var(--bg);stroke-width:6px;stroke-linejoin:round}
+.hot:hover .b,.hot:focus-visible .b,.hot.sel .b{fill:var(--hv)}
+.hot:hover .n,.hot:focus-visible .n,.hot.sel .n{fill:var(--bg)}
+.train{animation:tr 13s linear infinite}@keyframes tr{from{transform:translateX(-420px)}to{transform:translateX(1650px)}}
+.veh{animation:vh 17s linear infinite}.v2{animation-duration:21s;animation-delay:-9s}.v3{animation-duration:12s;animation-delay:-5s}
+@keyframes vh{from{transform:translateX(-110px)}to{transform:translateX(1620px)}}
+.hook{animation:hk 9s ease-in-out infinite alternate}@keyframes hk{from{transform:translate(-60px,0)}to{transform:translate(70px,0)}}
+.wave{animation:wv 3s linear infinite}@keyframes wv{to{transform:translateX(-40px)}}
+.flow{animation:fl 1.4s linear infinite}@keyframes fl{to{stroke-dashoffset:-26}}
+.laser{animation:fl 1.4s linear infinite}
+.plane{animation:pl 5s ease-in-out infinite alternate}@keyframes pl{to{transform:translate(10px,-6px)}}
+.sr{fill:#4a1712}.sy{fill:#4a3a10}.sg{fill:#d4ff5a}
+.scene-info{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:22px;align-items:center;border:2px solid var(--ink);padding:18px 22px;margin-bottom:34px;min-height:104px}
+.si-n{font:800 40px/1 Archivo,sans-serif;color:var(--hv);min-width:1.6em}
+.scene-info b{font:800 22px/1.1 Archivo,sans-serif;text-transform:uppercase}
+.scene-info p{margin:6px 0 0;color:#d6d6d6;font-size:16px}
+.scene-info a{color:var(--hv);font-weight:600;white-space:nowrap}
+.prow .no{display:grid;width:58px;height:58px;border:2px solid currentColor;border-radius:50%;text-align:center;overflow:hidden;letter-spacing:0;color:var(--soft)}
+.prow .no i{font-style:normal;display:grid;place-items:center;font-size:11px}.prow .no i:first-child{border-bottom:2px solid currentColor;font:800 17px/1 Archivo,sans-serif}
+.prow:hover .no{color:var(--hv)}
+.job .strip{grid-column:1/-1;overflow-x:auto;border:1px solid var(--line);background:var(--bg2);padding:16px 18px}
+.strip svg{display:block;width:100%;min-width:680px;height:auto}
+.strip text{fill:#c2d2e4;font:600 12px Inter,sans-serif;letter-spacing:1px}
+.btn:disabled{background:#2a2a2a;border-color:#2a2a2a;color:#aaa;cursor:wait}
+.nl{display:flex;gap:16px;align-items:baseline}
+#stab{font:600 12px/1 Inter,sans-serif;letter-spacing:.1em;color:#c2d2e4;min-width:7.2em}
+#stab b{font:800 14px/1 Archivo,sans-serif;color:var(--hv);letter-spacing:0}
+#stabP{position:absolute;left:0;bottom:-2px;height:3px;background:var(--hv);width:0}
+.lay-text h2{font-size:clamp(40px,5.3vw,92px)}
+.lay-fig{display:grid;gap:6px}
+.lay-list li{color:#c2d2e4}
+@media(max-width:900px){nav a{font-size:13px}#gate .big{font-size:13.5vw}.lay-sticky{min-height:0;padding-block:70px}.sheet::after{display:none}.lay-text{display:contents}.lay-text .sta{order:1}.lay-text h2{order:2;margin:6px 0 0}.lay-fig{order:3}.lay-list{order:4}.lay-svg{max-height:none}.scene-info{grid-template-columns:auto minmax(0,1fr);gap:14px;min-height:176px;align-items:start}.scene-info .btn{grid-column:1/-1;justify-content:center}.si-n{font-size:30px}.ruler span{letter-spacing:0;font-size:10px}#stab{display:none}.prow{grid-template-columns:48px minmax(0,1fr) auto}.prow .no{width:46px;height:46px}.prow .no i{font-size:9px}.hero-row{grid-template-columns:1fr}.hero-row .facts{grid-row:auto}.photo{order:-1}.north{width:40px}}
+
+.btn:hover,.btn.solid{color:#04101f}.tape,.vnote{color:#04101f}
+.lay-list li{color:var(--soft);opacity:.72}.lay-list li.on{opacity:1}
+.job ul,.skills p,.cap p,.scene-info p,.lay-list li.on{color:#e3ebf4}
+
+
+
+.prow{grid-template-columns:70px minmax(0,1fr) minmax(0,440px)}
+.prow h3{font-size:clamp(26px,3.5vw,58px);line-height:.98}
+.pics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.pics img{width:100%;height:78px;object-fit:cover;object-position:35% 45%;background:#fff}
+.pics img:first-child{grid-column:1/-1;height:190px}
+.pics svg{grid-column:1/-1;width:100%;border:1px solid var(--line)}
+.vsub{font-size:clamp(26px,3vw,44px);margin:clamp(34px,5vw,60px) 0 18px}
+.vcourse{margin:-6px 0 18px;font-size:14px!important;letter-spacing:.08em!important;text-transform:none!important}
+.vint{max-width:76ch;font-size:clamp(17px,1.4vw,20px)}.vint p{margin:0 0 .9em}
+.stage{border:2px solid var(--ink);background:var(--bg)}
+.simg{background:#fff}.stage .simg img{display:block;margin:auto;width:100%;height:min(66vh,760px);max-height:none;object-fit:contain}
+.tb{display:grid;grid-template-columns:minmax(0,1fr) auto auto auto;border-top:2px solid var(--ink)}
+.tb>div{padding:14px 18px;border-right:1px solid var(--ln3)}
+.tb span{display:block;font:600 11px/1 Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--soft);margin-bottom:8px}
+.tb b{font:800 16px/1.15 Archivo,sans-serif}.tb-t b{font-size:clamp(20px,2vw,28px);text-transform:uppercase}
+.tb p{margin:6px 0 0;max-width:68ch;color:#e3ebf4}
+.tb .btn{border:0;justify-content:center;min-width:176px}
+.thumbs button{position:relative;opacity:.75}.thumbs button span{position:absolute;left:0;top:0;background:#04101f;color:var(--hv);font:800 12px/1 Archivo,sans-serif;padding:4px 6px}
+.gain{margin:0;padding:0;list-style:none;counter-reset:g}.cols .gain li{counter-increment:g;display:grid;grid-template-columns:44px 1fr;padding:12px 0}
+.gain li::before{content:counter(g);font:800 24px/1 Archivo,sans-serif;color:var(--hv)}
+.strip small{display:block;margin-top:10px;color:var(--soft);font-size:12.5px}
+@media(max-width:900px){.prow{grid-template-columns:48px minmax(0,1fr)}.pics{grid-column:1/-1}.simg{overflow-x:auto}.stage .simg img{height:auto;min-width:0}.tb{grid-template-columns:1fr 1fr}.tb-t{grid-column:1/-1;border-right:0!important;border-bottom:1px solid var(--ln3);min-height:172px}.tb .btn{grid-column:1/-1;padding:18px}}
+.lay-svg{cursor:default}.lay-ctrl #layBtn{order:2}
+.infra{overflow:hidden;border-block:2px solid var(--ln3);background:var(--bg2)}
+.infra svg{display:block;width:100%;height:clamp(110px,10vw,160px)}
+.infra text,.ebridge text{fill:#dbe6f2;font:600 14px Inter,sans-serif;letter-spacing:2px}
+.rail-t{animation:rt 9s linear infinite}@keyframes rt{from{transform:translateX(-600px)}to{transform:translateX(1650px)}}
+.truck{animation:rt 13s linear infinite}
+.flow2{animation:fw 1.2s linear infinite}@keyframes fw{to{stroke-dashoffset:-40}}
+.log{border:2px solid var(--ink)}
+.lh,.lr{display:grid;grid-template-columns:84px 132px minmax(0,1fr)}
+.lh{border-bottom:2px solid var(--ink);font:600 12px/1 Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase}
+.lh span{padding:14px;border-right:1px solid var(--ln3)}.lh span:last-child{border:0}
+.lr{border-bottom:1px solid var(--ln3)}.lr:last-child{border:0}
+.dp{padding:12px 14px;border-right:1px solid var(--ln3);font:800 16px/1 Archivo,sans-serif;color:var(--hv)}
+.gl{position:relative;border-right:1px solid var(--ln3)}
+.gl i{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:var(--bg);padding:6px 9px;font:800 13px/1 Archivo,sans-serif}
+.lr>div{padding:18px 22px}.lr h3{font-size:clamp(20px,1.9vw,27px);margin-bottom:8px}.lr p{margin:0;color:#e3ebf4;max-width:92ch}
+.p1{background:radial-gradient(circle at 7px 7px,#cfd9e4 0 4px,transparent 5px) 0 0/22px 20px,radial-gradient(circle at 5px 5px,#8fa9c6 0 3px,transparent 4px) 11px 10px/22px 20px,#4a5f78}
+.p2{background:radial-gradient(circle,#f0dca6 0 1.4px,transparent 2px) 0 0/9px 9px,#8a7442}
+.p3{background:repeating-linear-gradient(0deg,#c9b58e 0 1.5px,transparent 1.5px 9px),#6d5b3c}
+.p4{background:repeating-linear-gradient(135deg,#d79a73 0 2px,transparent 2px 10px),#7c4527}
+.p5{background:linear-gradient(60deg,transparent 46%,#aebccb 47% 50%,transparent 51%) 0 0/30px 26px,linear-gradient(-60deg,transparent 46%,#aebccb 47% 50%,transparent 51%) 0 0/30px 26px,#3b4654}
+.edu2{margin-top:clamp(50px,7vw,90px)}.edu2 .edu{margin:0 0 18px;grid-template-columns:1fr 1fr}.edu2 .edu div{border:0;padding:0 6px}
+.ebridge{display:block;width:100%;height:auto}
+.gantry{position:relative;margin:clamp(36px,5vw,64px) 0 0;padding:34px 46px 0}
+.gantry::before,.gantry::after{content:"";position:absolute;top:0;bottom:-40px;width:18px;background:linear-gradient(90deg,#8d9296,#dfe5ea 45%,#8d9296)}.gantry::before{left:0}.gantry::after{right:0}
+.beam{position:absolute;left:0;right:0;top:12px;height:46px;border-block:7px solid #cfd9e4;background:repeating-linear-gradient(60deg,transparent 0 22px,#cfd9e4 22px 26px),repeating-linear-gradient(-60deg,transparent 0 22px,#cfd9e4 22px 26px)}
+.signs{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;padding-top:18px}
+.sign{position:relative;display:grid;gap:8px;align-content:start;background:#00693e;border:4px solid #fff;box-shadow:0 0 0 4px #00693e;border-radius:14px;padding:20px 22px;color:#fff;text-decoration:none;transition:transform .25s}
+.sign:hover{transform:translateY(5px);background:#008550;box-shadow:0 0 0 4px #008550}
+.sign i{justify-self:end;margin:-42px 0 0;background:#00693e;border:3px solid #fff;border-radius:8px;padding:6px 12px;font:800 14px/1 Archivo,sans-serif;text-transform:uppercase}
+.sign b{font:800 clamp(26px,3vw,44px)/1 Archivo,sans-serif}.sign span{font-weight:600;font-size:clamp(14px,1.2vw,17px);overflow-wrap:anywhere}
+.sign u{text-decoration:none;font:800 34px/1 Archivo,sans-serif;justify-self:center;color:#ffd23d}
+#contact .cgrid{margin-top:80px}
+.thumbs button{width:92px}
+@media(max-width:900px){.lh,.lr{grid-template-columns:52px 74px minmax(0,1fr)}.lh span{padding:12px 8px;letter-spacing:.04em;font-size:11px}.dp{padding:12px 8px;font-size:13px}.gl i{font-size:10px;padding:5px}.lr>div{padding:14px}.lr p{font-size:15px}
+.signs{grid-template-columns:1fr;gap:38px;padding-top:30px}.gantry{padding:34px 30px 0}.gantry::before,.gantry::after{width:12px}.sign u{display:none}.edu2 .edu{grid-template-columns:1fr 1fr;font-size:14px}.edu2 .edu b{font-size:17px}.ebridge{height:120px}.ebridge text{font-size:26px;letter-spacing:0}}
+
+#rv{position:fixed;inset:0;z-index:45;background:var(--bg);overflow:auto}#rv[hidden]{display:none}
+.rv-bar{position:sticky;top:0;display:flex;justify-content:space-between;align-items:center;gap:14px;padding:12px var(--pad);background:var(--bg);border-bottom:1px solid var(--line)}
+.rv-bar button{font:800 18px/1 Archivo,sans-serif;text-transform:uppercase;padding:12px 0}
+#rv img{width:min(940px,calc(100% - 24px));margin:20px auto 50px;background:#fff}
+button.sign{font:inherit;text-align:left}
+</style>
+</head>
+<body>
+
+<div id="gate" role="button" tabindex="0" aria-label="Enter portfolio">
+ <div class="sheet" aria-hidden="true"><i style="left:6.25%">1</i><i style="left:18.75%">2</i><i style="left:31.25%">3</i><i style="left:43.75%">4</i><i style="left:56.25%">5</i><i style="left:68.75%">6</i><i style="left:81.25%">7</i><i style="left:93.75%">8</i><b style="top:10.0%">A</b><b style="top:30.0%">B</b><b style="top:50.0%">C</b><b style="top:70.0%">D</b><b style="top:90.0%">E</b><svg class="north" viewBox="0 0 60 80"><circle cx="30" cy="48" r="22"/><path d="M30 14L42 62L30 54L18 62Z"/><text x="30" y="11">N</text></svg></div>
+ <div class="road"></div>
+ <div class="lines">
+  <div class="big l1">Sujay Harsha</div>
+  <div class="big mid" aria-live="off"><span id="cycle">Civil</span><span class="cursorword"></span></div>
+  <div class="big l3">Portfolio</div>
+ </div>
+ <div class="hint">Click anywhere to enter</div>
+</div>
+
+<nav><span class="nl"><a href="#top">SHP</a><span id="stab" aria-hidden="true">STA <b id="stabN">0+00</b></span></span><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a><u id="stabP"></u></nav>
+
+<main>
+<section id="top">
+ <div class="sta reveal">STA 0+00 · Sheet 1 of 7 · Lowell, Massachusetts</div>
+ <h1 class="name reveal" style="margin-top:18px"><span>Sujay Harsha</span><span class="hv">Pamulapati</span></h1>
+ <div class="hero-row">
+  <div class="reveal">
+   <p>Civil engineering graduate student at UMass Lowell, focused on transportation. I bring field survey, inspection and concrete quality-control experience from my internships, and traffic, transit and GIS work from graduate projects. Looking for Summer 2027 civil, construction and transportation internships.</p>
+   <div class="btns">
+    <a class="btn solid" href="#projects">View projects →</a>
+    <button class="btn" type="button" data-resume>Resume →</button>
+   </div>
+  </div>
+  <div class="facts reveal">
+   <div><b>3.8</b><span>Graduate GPA</span></div>
+   <div><b>Dec 2027</b><span>M.S. expected</span></div>
+   <div><b>3</b><span>Engineering internships</span></div>
+   <div><b>4</b><span>Graduate projects</span></div>
+  </div>
+  <img class="photo reveal" src="img/photo.jpg" alt="Portrait of Sujay Harsha Pamulapati">
+ </div>
+ <div class="scene-box" id="sceneBox"><svg class="scene" viewBox="0 0 1600 580" role="group" aria-label="Section drawing of a city: cable-stayed bridge over a river, steel frame building with tower crane, surveying, buried concrete pipe, traffic signal, bus, airplane and subway tunnel"><defs>
+<pattern id="fill" width="18" height="18" patternUnits="userSpaceOnUse"><path d="M0 18L18 0" stroke="var(--h1)" stroke-width="1.5"/></pattern>
+<pattern id="clay" width="30" height="14" patternUnits="userSpaceOnUse"><path d="M0 4H16M15 11H30" stroke="var(--h1)" stroke-width="1.5"/></pattern>
+<pattern id="rock" width="34" height="26" patternUnits="userSpaceOnUse"><path d="M4 22L12 6L20 18M22 24L29 10" stroke="var(--h1)" stroke-width="1.5" fill="none"/></pattern></defs><path d="M0 250H430L480 390H1120L1170 250H1600V330H1144L1120 390H480L456 330H0Z" fill="var(--soil)"/><path d="M0 250H430L456 330H0ZM1170 250H1600V330H1144Z" fill="url(#fill)"/><path d="M0 330H456L480 390H1120L1144 330H1600V455H0Z" fill="var(--clay)"/><path d="M0 330H456L480 390H1120L1144 330H1600V455H0Z" fill="url(#clay)"/><rect y="455" width="1600" height="125" fill="var(--bg2)"/><rect y="455" width="1600" height="125" fill="url(#rock)"/><path d="M0 455H1600M0 330H456M1144 330H1600" stroke="var(--ln3)" stroke-dasharray="10 8" stroke-width="1.5"/><path d="M455 318H1145L1120 390H480Z" fill="var(--water)"/><path class="wave" d="M430 318q10 -7 20 0t20 0q10 -7 20 0t20 0q10 -7 20 0t20 0q10 -7 20 0t20 0q10 -7 20 0t20 0q10 -7 20 0t20 0q10 -7 20 0t20 0q10 -7 20 0t20 0q10 -7 20 0t20 0q10 -7 20 0t20 0q10 -7 20 0t20 0q10 -7 20 0t20 0q10 -7 20 0t20 0q10 -7 20 0t20 0q10 -7 20 0t20 0q10 -7 20 0t20 0q10 -7 20 0t20 0q10 -7 20 0t20 0q10 -7 20 0t20 0" stroke="#4fb3d9" stroke-width="2.5" fill="none" clip-path="url(#wc)"/><clipPath id="wc"><rect x="455" y="300" width="690" height="40"/></clipPath><rect x="-10" y="474" width="1620" height="60" fill="var(--bg)" stroke="#8d9296" stroke-width="4"/><path d="M0 527H1600" stroke="#8d9296" stroke-width="2"/><path d="M20 474v7M20 527v7" stroke="#8d9296" stroke-width="2"/><path d="M60 474v7M60 527v7" stroke="#8d9296" stroke-width="2"/><path d="M100 474v7M100 527v7" stroke="#8d9296" stroke-width="2"/><path d="M140 474v7M140 527v7" stroke="#8d9296" stroke-width="2"/><path d="M180 474v7M180 527v7" stroke="#8d9296" stroke-width="2"/><path d="M220 474v7M220 527v7" stroke="#8d9296" stroke-width="2"/><path d="M260 474v7M260 527v7" stroke="#8d9296" stroke-width="2"/><path d="M300 474v7M300 527v7" stroke="#8d9296" stroke-width="2"/><path d="M340 474v7M340 527v7" stroke="#8d9296" stroke-width="2"/><path d="M380 474v7M380 527v7" stroke="#8d9296" stroke-width="2"/><path d="M420 474v7M420 527v7" stroke="#8d9296" stroke-width="2"/><path d="M460 474v7M460 527v7" stroke="#8d9296" stroke-width="2"/><path d="M500 474v7M500 527v7" stroke="#8d9296" stroke-width="2"/><path d="M540 474v7M540 527v7" stroke="#8d9296" stroke-width="2"/><path d="M580 474v7M580 527v7" stroke="#8d9296" stroke-width="2"/><path d="M620 474v7M620 527v7" stroke="#8d9296" stroke-width="2"/><path d="M660 474v7M660 527v7" stroke="#8d9296" stroke-width="2"/><path d="M700 474v7M700 527v7" stroke="#8d9296" stroke-width="2"/><path d="M740 474v7M740 527v7" stroke="#8d9296" stroke-width="2"/><path d="M780 474v7M780 527v7" stroke="#8d9296" stroke-width="2"/><path d="M820 474v7M820 527v7" stroke="#8d9296" stroke-width="2"/><path d="M860 474v7M860 527v7" stroke="#8d9296" stroke-width="2"/><path d="M900 474v7M900 527v7" stroke="#8d9296" stroke-width="2"/><path d="M940 474v7M940 527v7" stroke="#8d9296" stroke-width="2"/><path d="M980 474v7M980 527v7" stroke="#8d9296" stroke-width="2"/><path d="M1020 474v7M1020 527v7" stroke="#8d9296" stroke-width="2"/><path d="M1060 474v7M1060 527v7" stroke="#8d9296" stroke-width="2"/><path d="M1100 474v7M1100 527v7" stroke="#8d9296" stroke-width="2"/><path d="M1140 474v7M1140 527v7" stroke="#8d9296" stroke-width="2"/><path d="M1180 474v7M1180 527v7" stroke="#8d9296" stroke-width="2"/><path d="M1220 474v7M1220 527v7" stroke="#8d9296" stroke-width="2"/><path d="M1260 474v7M1260 527v7" stroke="#8d9296" stroke-width="2"/><path d="M1300 474v7M1300 527v7" stroke="#8d9296" stroke-width="2"/><path d="M1340 474v7M1340 527v7" stroke="#8d9296" stroke-width="2"/><path d="M1380 474v7M1380 527v7" stroke="#8d9296" stroke-width="2"/><path d="M1420 474v7M1420 527v7" stroke="#8d9296" stroke-width="2"/><path d="M1460 474v7M1460 527v7" stroke="#8d9296" stroke-width="2"/><path d="M1500 474v7M1500 527v7" stroke="#8d9296" stroke-width="2"/><path d="M1540 474v7M1540 527v7" stroke="#8d9296" stroke-width="2"/><path d="M1580 474v7M1580 527v7" stroke="#8d9296" stroke-width="2"/><g class="train"><g transform="translate(0,0)"><rect y="487" width="122" height="36" rx="6" fill="#d4ff5a"/><rect x="12" y="494" width="18" height="12" fill="var(--bg)"/><rect x="39" y="494" width="18" height="12" fill="var(--bg)"/><rect x="66" y="494" width="18" height="12" fill="var(--bg)"/><rect x="93" y="494" width="18" height="12" fill="var(--bg)"/><circle cx="24" cy="524" r="4" fill="#777"/><circle cx="98" cy="524" r="4" fill="#777"/></g><g transform="translate(128,0)"><rect y="487" width="122" height="36" rx="6" fill="#d4ff5a"/><rect x="12" y="494" width="18" height="12" fill="var(--bg)"/><rect x="39" y="494" width="18" height="12" fill="var(--bg)"/><rect x="66" y="494" width="18" height="12" fill="var(--bg)"/><rect x="93" y="494" width="18" height="12" fill="var(--bg)"/><circle cx="24" cy="524" r="4" fill="#777"/><circle cx="98" cy="524" r="4" fill="#777"/></g><g transform="translate(256,0)"><rect y="487" width="122" height="36" rx="6" fill="#d4ff5a"/><rect x="12" y="494" width="18" height="12" fill="var(--bg)"/><rect x="39" y="494" width="18" height="12" fill="var(--bg)"/><rect x="66" y="494" width="18" height="12" fill="var(--bg)"/><rect x="93" y="494" width="18" height="12" fill="var(--bg)"/><circle cx="24" cy="524" r="4" fill="#777"/><circle cx="98" cy="524" r="4" fill="#777"/></g></g><path d="M60 250V70M120 250V70M180 250V70M240 250V70M52 70H248M52 115H248M52 160H248M52 205H248M60 115L120 70M120 115L60 70M60 205L120 160M120 205L60 160M180 160L240 115M240 160L180 115" stroke="#cfd3d6" stroke-width="3" fill="none"/><path d="M55 250V282H38V296H82V282H65V250Z" fill="#7c8084"/><path d="M115 250V282H98V296H142V282H125V250Z" fill="#7c8084"/><path d="M175 250V282H158V296H202V282H185V250Z" fill="#7c8084"/><path d="M235 250V282H218V296H262V282H245V250Z" fill="#7c8084"/><g stroke="#d4ff5a" stroke-width="2.5" fill="none"><path d="M300 250V34M318 250V34M300 250L318 232M318 250L300 232M300 232L318 214M318 232L300 214M300 214L318 196M318 214L300 196M300 196L318 178M318 196L300 178M300 178L318 160M318 178L300 160M300 160L318 142M318 160L300 142M300 142L318 124M318 142L300 124M300 124L318 106M318 124L300 106M300 106L318 88M318 106L300 88M300 88L318 70M318 88L300 70M300 70L318 52M318 70L300 52M300 52L318 34M318 52L300 34"/><path d="M309 6L300 34H318ZM30 34H400M30 24H300M309 6L60 24M309 6L395 34"/><path d="M36 34L48 24L60 34M60 34L72 24L84 34M84 34L96 24L108 34M108 34L120 24L132 34M132 34L144 24L156 34M156 34L168 24L180 34M180 34L192 24L204 34M204 34L216 24L228 34M228 34L240 24L252 34M252 34L264 24L276 34M276 34L288 24L300 34" stroke-width="1.5"/></g><rect x="372" y="34" width="28" height="24" fill="#8d9296"/><rect x="319" y="36" width="20" height="22" fill="#d4ff5a"/><g class="hook"><path d="M150 34V52" stroke="#fff" stroke-width="2"/><rect x="118" y="52" width="64" height="7" fill="#fff"/></g><path d="M600 56L400 236M600 56L800 236M600 67L422 236M600 67L778 236M600 78L444 236M600 78L756 236M600 89L466 236M600 89L734 236M600 100L488 236M600 100L712 236M600 111L510 236M600 111L690 236M600 122L532 236M600 122L668 236M600 133L554 236M600 133L646 236" stroke="#9fa5a9" stroke-width="1.6"/><path d="M591 236L594 40H606L609 236V372H591Z" fill="#cfd3d6"/><rect x="554" y="368" width="92" height="22" fill="#8d9296"/><path d="M568 390V448M600 390V448M632 390V448" stroke="#8d9296" stroke-width="10"/><path d="M1000 56L800 236M1000 56L1200 236M1000 67L822 236M1000 67L1178 236M1000 78L844 236M1000 78L1156 236M1000 89L866 236M1000 89L1134 236M1000 100L888 236M1000 100L1112 236M1000 111L910 236M1000 111L1090 236M1000 122L932 236M1000 122L1068 236M1000 133L954 236M1000 133L1046 236" stroke="#9fa5a9" stroke-width="1.6"/><path d="M991 236L994 40H1006L1009 236V372H991Z" fill="#cfd3d6"/><rect x="954" y="368" width="92" height="22" fill="#8d9296"/><path d="M968 390V448M1000 390V448M1032 390V448" stroke="#8d9296" stroke-width="10"/><rect x="0" y="236" width="1600" height="14" fill="#cfd3d6"/><path d="M0 243H1600" stroke="var(--bg)" stroke-width="2" stroke-dasharray="26 18"/><path d="M400 250V262H1200V250" stroke="#cfd3d6" stroke-width="3" fill="none"/><g stroke="#c2d2e4" stroke-width="1.5"><path d="M600 20H1000M600 12V28M1000 12V28"/></g><text class="lb" x="800" y="12" text-anchor="middle">MAIN SPAN</text><g stroke="#cfd3d6" stroke-width="4" fill="none"><path d="M1262 236L1282 178L1302 236M1282 178V236"/></g><rect x="1270" y="152" width="24" height="26" rx="4" fill="#d4ff5a"/><circle cx="1294" cy="164" r="5" fill="var(--bg)" stroke="#d4ff5a" stroke-width="2"/><path class="laser" d="M1300 164H1418" stroke="#ff6a4d" stroke-width="2" stroke-dasharray="6 6"/><path d="M1424 236V140" stroke="#cfd3d6" stroke-width="4"/><circle cx="1424" cy="164" r="8" fill="#ff6a4d"/><path d="M1550 236V110H1488" stroke="#cfd3d6" stroke-width="5" fill="none"/><rect x="1476" y="104" width="24" height="60" rx="4" fill="#1b1b1b" stroke="#cfd3d6" stroke-width="2"/><circle class="sr" cx="1488" cy="116" r="7"/><circle class="sy" cx="1488" cy="134" r="7"/><circle class="sg" cx="1488" cy="152" r="7"/><rect x="1316" y="250" width="36" height="66" fill="var(--bg)" stroke="#8d9296" stroke-width="4"/><path d="M1318 252H1350" stroke="#fff" stroke-width="3" stroke-dasharray="5 4"/><path d="M1352 292H1600V320H1352Z" fill="#8d9296"/><path d="M1352 298H1600V314H1352Z" fill="var(--water)"/><path d="M1430 288V324M1510 288V324" stroke="#fff" stroke-width="5"/><path class="flow" d="M1352 308H1600" stroke="#4fb3d9" stroke-width="3" stroke-dasharray="14 12"/><path d="M1230 96Q1400 78 1590 18" stroke="#666" stroke-width="2" stroke-dasharray="8 8" fill="none"/><g class="plane" fill="#fff"><path transform="translate(1385 66) rotate(-10)" d="M-44 0Q-38 -9 -20 -9H34Q50 -8 54 0Q50 6 34 6H-28L-40 0ZM-44 -2L-56 -24H-44L-28 -8ZM4 2L-14 24H-4L22 2ZM4 -8L-8 -20H0L20 -8Z"/></g><g class="veh v1"><rect y="206" width="92" height="26" rx="4" fill="#d4ff5a"/><path d="M8 212H84" stroke="var(--bg)" stroke-width="9" stroke-dasharray="13 4"/><circle cx="20" cy="233" r="6" fill="#111" stroke="#fff" stroke-width="2"/><circle cx="72" cy="233" r="6" fill="#111" stroke="#fff" stroke-width="2"/></g><g class="veh v2"><path d="M0 208L10 226H52L60 206Z" fill="#fff"/><path d="M62 210H78L86 220V230H0V226H62Z" fill="#ff8a3d"/><circle cx="16" cy="232" r="7" fill="#111" stroke="#fff" stroke-width="2"/><circle cx="34" cy="232" r="7" fill="#111" stroke="#fff" stroke-width="2"/><circle cx="74" cy="232" r="7" fill="#111" stroke="#fff" stroke-width="2"/></g><g class="veh v3"><path d="M0 230V220L10 218L18 208H36L46 218L54 221V230Z" fill="#8fb7ff"/><circle cx="13" cy="232" r="5" fill="#111" stroke="#fff" stroke-width="2"/><circle cx="42" cy="232" r="5" fill="#111" stroke="#fff" stroke-width="2"/></g><text class="lb" x="16" y="316">FILL</text><text class="lb" x="16" y="440">CLAY</text><text class="lb" x="16" y="568">BEDROCK</text><text class="lb" x="800" y="360" text-anchor="middle">RIVER</text><text class="lb" x="600" y="440" text-anchor="middle" dx="-126">DRILLED SHAFTS</text><g class="hot" data-k="0"><circle cx="600" cy="40" r="44" fill="transparent"/><circle class="b" cx="600" cy="40" r="21"/><text class="n" x="600" y="47">1</text><text class="t" x="570" y="46" text-anchor="end">BRIDGE</text></g><g class="hot" data-k="1"><circle cx="215" cy="92" r="44" fill="transparent"/><circle class="b" cx="215" cy="92" r="21"/><text class="n" x="215" y="99">2</text><text class="t" style="display:none" x="245" y="98" text-anchor="start">STEEL FRAME</text></g><g class="hot" data-k="2"><circle cx="1282" cy="200" r="44" fill="transparent"/><circle class="b" cx="1282" cy="200" r="21"/><text class="n" x="1282" y="207">3</text><text class="t" x="1252" y="206" text-anchor="end">SURVEY</text></g><g class="hot" data-k="3"><circle cx="1476" cy="306" r="44" fill="transparent"/><circle class="b" cx="1476" cy="306" r="21"/><text class="n" x="1476" y="313">4</text><text class="t" x="1476" y="350"  text-anchor="middle">RCC PIPE</text></g><g class="hot" data-k="4"><circle cx="1520" cy="200" r="44" fill="transparent"/><circle class="b" cx="1520" cy="200" r="21"/><text class="n" x="1520" y="207">5</text><text class="t" x="1520" y="190" style="display:none" text-anchor="start">SIGNAL</text></g><g class="hot" data-k="5"><circle cx="800" cy="196" r="44" fill="transparent"/><circle class="b" cx="800" cy="196" r="21"/><text class="n" x="800" y="203">6</text><text class="t" x="800" y="164" text-anchor="middle">BUS LANE</text></g><g class="hot" data-k="6"><circle cx="800" cy="504" r="44" fill="transparent"/><circle class="b" cx="800" cy="504" r="21"/><text class="n" x="800" y="511">7</text><text class="t" x="800" y="464" text-anchor="middle">SUBWAY</text></g><g class="hot" data-k="7"><circle cx="1300" cy="66" r="44" fill="transparent"/><circle class="b" cx="1300" cy="66" r="21"/><text class="n" x="1300" y="73">8</text><text class="t" x="1270" y="72" text-anchor="end">AIRPORT</text></g></svg></div>
+ <div class="scene-info" aria-live="polite"><div class="si-n" id="siN">1–8</div><div><b id="siT">Click any number on the drawing</b><p id="siP">Each part of this section connects to my education, an internship or a course project.</p></div><button class="btn solid" id="siB" type="button">Start →</button></div>
+ <div class="ruler" aria-hidden="true"><span>0+00</span><span>1+00</span><span>2+00</span><span>3+00</span><span>4+00</span><span>5+00</span><span>6+00</span></div>
+</section>
+
+
+<div style="overflow:hidden;padding:30px 0"><div class="tape" aria-hidden="true"><div>
+ <span>Field surveys</span><i>✦</i><span>Concrete QC</span><i>✦</i><span>Site inspections</span><i>✦</i><span>Revit</span><i>✦</i><span>ArcGIS Pro</span><i>✦</i><span>Crash analysis</span><i>✦</i><span>Complete Streets</span><i>✦</i><span>Transit planning</span><i>✦</i><span>Technical reports</span><i>✦</i>
+ <span>Field surveys</span><i>✦</i><span>Concrete QC</span><i>✦</i><span>Site inspections</span><i>✦</i><span>Revit</span><i>✦</i><span>ArcGIS Pro</span><i>✦</i><span>Crash analysis</span><i>✦</i><span>Complete Streets</span><i>✦</i><span>Transit planning</span><i>✦</i><span>Technical reports</span><i>✦</i>
+</div></div></div>
+
+<section id="bring">
+ <div class="sec-head reveal">
+  <div><div class="sta">STA 1+00 · Sheet 2 of 7</div><h2 style="margin-top:14px">What I bring</h2></div>
+  <p>Ready to support a civil engineering team on site, in the lab or in the office, and eager to learn your design tools.</p>
+ </div>
+ <div class="caps">
+  <div class="cap reveal"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 8 v10 M22 18 h20 v12 h-20z M32 30 L18 58 M32 30 L46 58 M32 30 v28"/><circle cx="32" cy="24" r="3"/></svg><h3>Site &amp; field</h3><p>Field surveys and inspections of irrigation canals and water infrastructure.</p><span>Nagarjuna Sagar Project</span></div>
+  <div class="cap reveal"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="22"/><circle cx="32" cy="32" r="14"/><path d="M10 32 h-4 M58 32 h-4"/></svg><h3>Concrete &amp; QC</h3><p>Material quality and concrete mix design checks for RCC pipe production; inventory logistics.</p><span>Jaya Hume Pipes</span></div>
+  <div class="cap reveal"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="10" width="48" height="44"/><path d="M8 44 h48 M36 44 v10 M16 18 h18 v18 h-18z M40 20 h10 M40 26 h10 M40 32 h6"/></svg><h3>Drawings &amp; models</h3><p>3D models, floor plans and drawings in Revit.</p><span>SkillDzire</span></div>
+  <div class="cap reveal"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M20 58 L28 6 M44 58 L36 6 M32 52 v-6 M32 38 v-6 M32 24 v-6 M32 12 v-4"/></svg><h3>Traffic &amp; transit</h3><p>Crash analysis, Complete Streets, transit planning and FTA funding.</p><span>Graduate projects</span></div>
+  <div class="cap reveal"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M10 50 L26 30 L38 40 L54 16"/><circle cx="26" cy="30" r="3"/><circle cx="38" cy="40" r="3"/><circle cx="54" cy="16" r="3"/><path d="M8 8 v48 h48"/></svg><h3>GIS &amp; data</h3><p>ArcGIS Pro spatial analysis and location-allocation; Excel crash and census data.</p><span>GIS &amp; MA-38 projects</span></div>
+  <div class="cap reveal"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M16 6 h24 l10 10 v42 h-34z M40 6 v10 h10 M22 28 h22 M22 36 h22 M22 44 h14"/></svg><h3>Reports</h3><p>Technical reports, proposals and presentations for every internship and project.</p><span>All work</span></div>
+ </div>
+</section>
+
+<section id="layers" aria-labelledby="layers-h">
+ <div class="lay-wrap">
+  <div class="lay-sticky">
+   <div class="lay-text">
+    <div class="sta">STA 2+00 · Sheet 3 of 7 · Typical pavement section</div>
+    <h2 id="layers-h">Built layer<br>by layer</h2>
+    <p class="lay-intro">Every good road starts from the ground up. So does my career.</p>
+    <ol class="lay-list">
+     <li data-l="0"><span>Subgrade</span><b>Foundation</b>B.Tech in Civil Engineering, R.V.R. &amp; J.C. College of Engineering · 2021–2025</li>
+     <li data-l="1"><span>Subbase</span><b>Field work</b>Site Engineering Intern, Nagarjuna Sagar Project · field surveys and canal inspections · 2023</li>
+     <li data-l="2"><span>Base course</span><b>Drawings</b>Revit Architecture Intern, SkillDzire · 3D models, plans and drawings · 2024</li>
+     <li data-l="3"><span>Binder course</span><b>Materials &amp; QC</b>Production &amp; Quality Engineering Intern, Jaya Hume Pipes · concrete quality control · 2025</li>
+     <li data-l="4"><span>Surface course</span><b>Graduate study</b>M.S. Civil &amp; Environmental Engineering (Transportation), UMass Lowell · GPA 3.8 · 2026–2027</li>
+     <li data-l="5"><span>Pavement markings</span><b>Next: your team</b>Summer 2027 civil, construction or transportation internship. <a href="#contact">Let's talk →</a></li>
+    </ol>
+   </div>
+   <div class="lay-fig">
+   <svg class="lay-svg" id="laySvg" viewBox="0 0 600 520" role="img" aria-label="Pavement cross-section built from six layers: subgrade, subbase, base course, binder course, surface course and pavement markings">
+    <defs>
+     <pattern id="soil" width="14" height="14" patternUnits="userSpaceOnUse"><rect width="14" height="14" fill="#2a2119"/><path d="M0 14 L14 0" stroke="#4a3a2a" stroke-width="2"/></pattern>
+     <pattern id="gravel" width="22" height="18" patternUnits="userSpaceOnUse"><rect width="22" height="18" fill="#3d3b38"/><circle cx="6" cy="6" r="4" fill="#5c5c5c"/><circle cx="16" cy="12" r="3" fill="#505050"/></pattern>
+     <pattern id="agg" width="12" height="12" patternUnits="userSpaceOnUse"><rect width="12" height="12" fill="#4b4b4b"/><circle cx="3" cy="3" r="1.8" fill="#777"/><circle cx="9" cy="8" r="1.5" fill="#6a6a6a"/></pattern>
+     <pattern id="asph" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#1f1f1f"/><circle cx="2" cy="2" r="1" fill="#2e2e2e"/><circle cx="6" cy="5" r=".8" fill="#333"/></pattern>
+    </defs>
+    <g class="lyr" data-l="0"><rect x="40" y="380" width="520" height="110" fill="url(#soil)"/><text x="545" y="440" text-anchor="end" font-family="Inter,sans-serif" font-weight="700" font-size="13" letter-spacing="1.5" fill="#e8e8e8">SUBGRADE · B.TECH</text></g>
+    <g class="lyr" data-l="1"><rect x="40" y="310" width="520" height="70" fill="url(#gravel)"/><text x="545" y="350" text-anchor="end" font-family="Inter,sans-serif" font-weight="700" font-size="13" letter-spacing="1.5" fill="#e8e8e8">SUBBASE · FIELD WORK</text></g>
+    <g class="lyr" data-l="2"><rect x="40" y="255" width="520" height="55" fill="url(#agg)"/><text x="545" y="287" text-anchor="end" font-family="Inter,sans-serif" font-weight="700" font-size="13" letter-spacing="1.5" fill="#e8e8e8">BASE · DRAWINGS</text></g>
+    <g class="lyr" data-l="3"><rect x="40" y="215" width="520" height="40" fill="#151515"/><rect x="40" y="215" width="520" height="40" fill="url(#asph)" opacity=".6"/><text x="545" y="240" text-anchor="end" font-family="Inter,sans-serif" font-weight="700" font-size="13" letter-spacing="1.5" fill="#e8e8e8">BINDER · CONCRETE QC</text></g>
+    <g class="lyr" data-l="4"><rect x="40" y="185" width="520" height="30" fill="url(#asph)"/><path d="M40 185 H560" stroke="var(--ln3)" stroke-width="2"/><text x="545" y="205" text-anchor="end" font-family="Inter,sans-serif" font-weight="700" font-size="13" letter-spacing="1.5" fill="#e8e8e8">SURFACE · M.S.</text></g>
+    <g class="lyr" data-l="5"><rect x="60" y="179" width="8" height="6" fill="#fff"/><rect x="532" y="179" width="8" height="6" fill="#fff"/><g fill="#d4ff5a"><rect x="150" y="179" width="50" height="6"/><rect x="275" y="179" width="50" height="6"/><rect x="400" y="179" width="50" height="6"/></g>
+     <path d="M500 179 V70" stroke="#bbb" stroke-width="5"/><rect x="430" y="40" width="140" height="62" rx="6" fill="#d4ff5a"/><text x="500" y="68" text-anchor="middle" font-family="Archivo,Inter,sans-serif" font-weight="800" font-size="20" fill="var(--bg)">SUMMER</text><text x="500" y="92" text-anchor="middle" font-family="Archivo,Inter,sans-serif" font-weight="800" font-size="20" fill="var(--bg)">2027 →</text></g>
+    <g class="dims" font-family="Inter,sans-serif" font-size="12" font-weight="600" fill="#c2d2e4" letter-spacing="1">
+     <path d="M30 185 V490" stroke="var(--ln3)" stroke-width="1.5"/><path d="M25 185 H35 M25 215 H35 M25 255 H35 M25 310 H35 M25 380 H35 M25 490 H35" stroke="var(--ln3)" stroke-width="1.5"/>
+    </g>
+   </svg>
+    <div class="lay-ctrl"><button class="btn solid" id="layBtn" type="button">Place subgrade →</button><span id="layCount">0 / 6 layers</span></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<div class="infra i-rail" role="img" aria-label="Railway track with a passing train"><svg viewBox="0 0 1600 150" preserveAspectRatio="xMidYMid slice"><g fill="#5b7fa8"><rect x="0" y="38" width="9" height="74"/><rect x="26" y="38" width="9" height="74"/><rect x="52" y="38" width="9" height="74"/><rect x="78" y="38" width="9" height="74"/><rect x="104" y="38" width="9" height="74"/><rect x="130" y="38" width="9" height="74"/><rect x="156" y="38" width="9" height="74"/><rect x="182" y="38" width="9" height="74"/><rect x="208" y="38" width="9" height="74"/><rect x="234" y="38" width="9" height="74"/><rect x="260" y="38" width="9" height="74"/><rect x="286" y="38" width="9" height="74"/><rect x="312" y="38" width="9" height="74"/><rect x="338" y="38" width="9" height="74"/><rect x="364" y="38" width="9" height="74"/><rect x="390" y="38" width="9" height="74"/><rect x="416" y="38" width="9" height="74"/><rect x="442" y="38" width="9" height="74"/><rect x="468" y="38" width="9" height="74"/><rect x="494" y="38" width="9" height="74"/><rect x="520" y="38" width="9" height="74"/><rect x="546" y="38" width="9" height="74"/><rect x="572" y="38" width="9" height="74"/><rect x="598" y="38" width="9" height="74"/><rect x="624" y="38" width="9" height="74"/><rect x="650" y="38" width="9" height="74"/><rect x="676" y="38" width="9" height="74"/><rect x="702" y="38" width="9" height="74"/><rect x="728" y="38" width="9" height="74"/><rect x="754" y="38" width="9" height="74"/><rect x="780" y="38" width="9" height="74"/><rect x="806" y="38" width="9" height="74"/><rect x="832" y="38" width="9" height="74"/><rect x="858" y="38" width="9" height="74"/><rect x="884" y="38" width="9" height="74"/><rect x="910" y="38" width="9" height="74"/><rect x="936" y="38" width="9" height="74"/><rect x="962" y="38" width="9" height="74"/><rect x="988" y="38" width="9" height="74"/><rect x="1014" y="38" width="9" height="74"/><rect x="1040" y="38" width="9" height="74"/><rect x="1066" y="38" width="9" height="74"/><rect x="1092" y="38" width="9" height="74"/><rect x="1118" y="38" width="9" height="74"/><rect x="1144" y="38" width="9" height="74"/><rect x="1170" y="38" width="9" height="74"/><rect x="1196" y="38" width="9" height="74"/><rect x="1222" y="38" width="9" height="74"/><rect x="1248" y="38" width="9" height="74"/><rect x="1274" y="38" width="9" height="74"/><rect x="1300" y="38" width="9" height="74"/><rect x="1326" y="38" width="9" height="74"/><rect x="1352" y="38" width="9" height="74"/><rect x="1378" y="38" width="9" height="74"/><rect x="1404" y="38" width="9" height="74"/><rect x="1430" y="38" width="9" height="74"/><rect x="1456" y="38" width="9" height="74"/><rect x="1482" y="38" width="9" height="74"/><rect x="1508" y="38" width="9" height="74"/><rect x="1534" y="38" width="9" height="74"/><rect x="1560" y="38" width="9" height="74"/><rect x="1586" y="38" width="9" height="74"/></g><path d="M0 54H1600M0 96H1600" stroke="#cfd9e4" stroke-width="5"/><g class="rail-t"><rect x="0" y="40" width="182" height="70" rx="5" fill="#d4ff5a"/><path d="M20 52H160M20 98H160" stroke="#0a2c55" stroke-width="5" stroke-dasharray="22 8"/><rect x="64" y="62" width="54" height="26" fill="#0a2c55" opacity=".35"/><rect x="190" y="40" width="182" height="70" rx="5" fill="#d4ff5a"/><path d="M210 52H350M210 98H350" stroke="#0a2c55" stroke-width="5" stroke-dasharray="22 8"/><rect x="254" y="62" width="54" height="26" fill="#0a2c55" opacity=".35"/><rect x="380" y="40" width="182" height="70" rx="14" fill="#d4ff5a"/><path d="M400 52H540M400 98H540" stroke="#0a2c55" stroke-width="5" stroke-dasharray="22 8"/><rect x="444" y="62" width="54" height="26" fill="#0a2c55" opacity=".35"/></g></svg></div>
+<section id="projects">
+ <div class="sec-head reveal">
+  <div><div class="sta">STA 3+00 · Sheet 4 of 7</div><h2 style="margin-top:14px">Projects</h2></div>
+  <p>Graduate course projects at UMass Lowell. Click a project to see the steps, the figures and what I gained.</p>
+ </div>
+ <div class="honest reveal"><b>Academic work, not field work.</b> These are class projects. I worked from public data, maps and reports; I did not visit the sites, collect field data or work for a client. My hands-on field experience is from my internships below.</div>
+ <div class="plist" id="plist"></div>
+</section>
+
+
+<div class="infra i-pipe" role="img" aria-label="Storm drain profile with manholes"><svg viewBox="0 0 1600 150" preserveAspectRatio="xMidYMid slice"><path d="M0 26H1600" stroke="#cfd9e4" stroke-width="4"/><rect y="28" width="1600" height="122" fill="var(--soil)"/><path d="M0 40L30 28M50 48L100 28" stroke="none"/><path d="M0 82L1600 100V126L0 108Z" fill="#8d9296"/><path d="M0 88L1600 106V120L0 102Z" fill="var(--water)"/><path class="flow2" d="M0 98L1600 116" stroke="#6fd0f5" stroke-width="4" stroke-dasharray="22 18"/><path d="M176 28V86H224V28" fill="#0a2c55" stroke="#cfd9e4" stroke-width="5"/><path d="M184 24H216" stroke="#d4ff5a" stroke-width="7"/><text x="236" y="52">MH-1</text><path d="M596 28V91H644V28" fill="#0a2c55" stroke="#cfd9e4" stroke-width="5"/><path d="M604 24H636" stroke="#d4ff5a" stroke-width="7"/><text x="656" y="52">MH-2</text><path d="M1016 28V96H1064V28" fill="#0a2c55" stroke="#cfd9e4" stroke-width="5"/><path d="M1024 24H1056" stroke="#d4ff5a" stroke-width="7"/><text x="1076" y="52">MH-3</text><path d="M1436 28V100H1484V28" fill="#0a2c55" stroke="#cfd9e4" stroke-width="5"/><path d="M1444 24H1476" stroke="#d4ff5a" stroke-width="7"/><text x="1496" y="52">MH-4</text><text x="350" y="78">STORM DRAIN PROFILE</text><text x="1180" y="86">SLOPE →</text></svg></div>
+<section id="experience">
+ <div class="sec-head reveal">
+  <div><div class="sta">STA 4+00 · Sheet 5 of 7</div><h2 style="margin-top:14px">Experience</h2></div>
+  <p>Most recent first: campus roles at UMass Lowell, then hands-on engineering internships in India.</p>
+ </div>
+ <div class="xp">
+  <div class="job reveal"><div><span class="sta">Sep 2026 – Present</span><h3>Graduate Specialist</h3><div class="where">Student Center Operations, UMass Lowell</div></div><ul><li>Support day-to-day student center operations, including event support, scheduling and building operations.</li><li>Coordinate with student staff and university personnel to plan events, manage schedules and meet operational needs.</li></ul></div>
+  <div class="job reveal"><div><span class="sta">May 2026 – Aug 2026</span><h3>Orientation Leader</h3><div class="where" style="color:var(--hv)">Leadership</div><div class="where">New Student &amp; Transition Programs, UMass Lowell</div></div><ul><li>Guided incoming students through orientation, advising on campus resources and academic procedures.</li><li>Collaborated with university staff and fellow orientation leaders to run orientation events and student engagement activities.</li></ul></div>
+  <div class="job reveal"><div><span class="sta">Jan 2025 – May 2025</span><h3>Production &amp; Quality Engineering Intern</h3><div class="where">Jaya Hume Pipes Pvt. Ltd., Guntur, India</div></div><ul><li>Monitored material quality and concrete mix design parameters for RCC pipe manufacturing.</li><li>Directed fellow interns in daily production and quality control, and coordinated raw material and pipe inventory logistics.</li><li>17-week internship that included site survey and data collection, design assistance, and quality control and testing for Hume pipe projects.</li></ul><div class="strip"><svg viewBox="0 0 1000 172" role="img" aria-label="Typical reinforced concrete pipe section with bell-and-spigot joints"><path d="M30 40H220V32H242V52H224M30 130H220V138H242V118H224" stroke="#cfd3d6" stroke-width="3" fill="none"/><path d="M30 40V54H224M30 130V116H224" stroke="#cfd3d6" stroke-width="2" fill="none"/><path d="M38 47H216M38 123H216" stroke="#d4ff5a" stroke-width="2.5" stroke-dasharray="3 9"/><path d="M245 40H435V32H457V52H439M245 130H435V138H457V118H439" stroke="#cfd3d6" stroke-width="3" fill="none"/><path d="M245 40V54H439M245 130V116H439" stroke="#cfd3d6" stroke-width="2" fill="none"/><path d="M253 47H431M253 123H431" stroke="#d4ff5a" stroke-width="2.5" stroke-dasharray="3 9"/><path d="M460 40H650V32H672V52H654M460 130H650V138H672V118H654" stroke="#cfd3d6" stroke-width="3" fill="none"/><path d="M460 40V54H654M460 130V116H654" stroke="#cfd3d6" stroke-width="2" fill="none"/><path d="M468 47H646M468 123H646" stroke="#d4ff5a" stroke-width="2.5" stroke-dasharray="3 9"/><path d="M20 85H690" stroke="#777" stroke-width="1.5" stroke-dasharray="30 8 6 8"/><circle cx="840" cy="85" r="55" stroke="#cfd3d6" stroke-width="3" fill="none"/><circle cx="840" cy="85" r="37" stroke="#cfd3d6" stroke-width="3" fill="none"/><circle cx="886.0" cy="85.0" r="3.2" fill="#d4ff5a"/><circle cx="882.5" cy="102.6" r="3.2" fill="#d4ff5a"/><circle cx="872.5" cy="117.5" r="3.2" fill="#d4ff5a"/><circle cx="857.6" cy="127.5" r="3.2" fill="#d4ff5a"/><circle cx="840.0" cy="131.0" r="3.2" fill="#d4ff5a"/><circle cx="822.4" cy="127.5" r="3.2" fill="#d4ff5a"/><circle cx="807.5" cy="117.5" r="3.2" fill="#d4ff5a"/><circle cx="797.5" cy="102.6" r="3.2" fill="#d4ff5a"/><circle cx="794.0" cy="85.0" r="3.2" fill="#d4ff5a"/><circle cx="797.5" cy="67.4" r="3.2" fill="#d4ff5a"/><circle cx="807.5" cy="52.5" r="3.2" fill="#d4ff5a"/><circle cx="822.4" cy="42.5" r="3.2" fill="#d4ff5a"/><circle cx="840.0" cy="39.0" r="3.2" fill="#d4ff5a"/><circle cx="857.6" cy="42.5" r="3.2" fill="#d4ff5a"/><circle cx="872.5" cy="52.5" r="3.2" fill="#d4ff5a"/><circle cx="882.5" cy="67.4" r="3.2" fill="#d4ff5a"/><path d="M803 85H877" stroke="#888" stroke-width="1.5"/><text x="840" y="80" text-anchor="middle">I.D.</text><text x="30" y="164">RCC PIPE · BELL-AND-SPIGOT JOINTS · LONGITUDINAL SECTION</text><text x="840" y="164" text-anchor="middle">END VIEW</text></svg><small>Typical drawing for illustration, not project work.</small></div></div>
+  <div class="job reveal"><div><span class="sta">May 2024 – Jul 2024</span><h3>Revit Architecture Intern</h3><div class="where">SkillDzire, Remote</div></div><ul><li>Created 3D architectural models, floor plans and drawings using Autodesk Revit.</li><li>Completed the 2-month program, run with the Andhra Pradesh State Council of Higher Education and approved by AICTE (certificate SDST-01689, July 2024).</li></ul><div class="strip"><svg viewBox="0 0 1000 172" role="img" aria-label="Typical floor plan and 3D model"><path d="M80 35H640V130H470M420 130H80V35M250 35V70M250 105V130M430 35V60M430 95V130" stroke="#cfd3d6" stroke-width="7" fill="none"/><path d="M250 70A35 35 0 0 1 285 105H250M430 60A35 35 0 0 0 395 95H430M420 130A50 50 0 0 1 470 80V130" stroke="#d4ff5a" stroke-width="2" fill="none"/><path d="M120 35H200M300 35H380M500 35H590M640 65V105" stroke="var(--bg)" stroke-width="3"/><path d="M540 40V74" stroke="#999" stroke-width="2"/><path d="M553 40V74" stroke="#999" stroke-width="2"/><path d="M566 40V74" stroke="#999" stroke-width="2"/><path d="M579 40V74" stroke="#999" stroke-width="2"/><path d="M592 40V74" stroke="#999" stroke-width="2"/><path d="M605 40V74" stroke="#999" stroke-width="2"/><path d="M618 40V74" stroke="#999" stroke-width="2"/><path d="M631 40V74" stroke="#999" stroke-width="2"/><path d="M534 74H634" stroke="#999" stroke-width="2"/><path d="M80 20V146" stroke="#666" stroke-width="1" stroke-dasharray="12 5 3 5"/><circle cx="80" cy="11" r="10" stroke="#aaa" fill="var(--bg)"/><text x="80" y="16" text-anchor="middle">A</text><path d="M250 20V146" stroke="#666" stroke-width="1" stroke-dasharray="12 5 3 5"/><circle cx="250" cy="11" r="10" stroke="#aaa" fill="var(--bg)"/><text x="250" y="16" text-anchor="middle">B</text><path d="M430 20V146" stroke="#666" stroke-width="1" stroke-dasharray="12 5 3 5"/><circle cx="430" cy="11" r="10" stroke="#aaa" fill="var(--bg)"/><text x="430" y="16" text-anchor="middle">C</text><path d="M640 20V146" stroke="#666" stroke-width="1" stroke-dasharray="12 5 3 5"/><circle cx="640" cy="11" r="10" stroke="#aaa" fill="var(--bg)"/><text x="640" y="16" text-anchor="middle">D</text><g stroke="#cfd3d6" stroke-width="2.5" fill="none"><path d="M760 70L850 105L950 65L860 34ZM760 70V108L850 145L950 103V65M850 105V145"/><path d="M780 90L800 98V112L780 104ZM820 106L838 113V127L820 120ZM870 108L890 100V116L870 124ZM910 92L930 84V100L910 108Z" stroke="#d4ff5a"/></g><text x="80" y="166">FLOOR PLAN</text><text x="855" y="166" text-anchor="middle">3D MODEL</text></svg><small>Typical drawing for illustration, not project work.</small></div></div>
+  <div class="job reveal"><div><span class="sta">May 2023 – Jun 2023</span><h3>Site Engineering Intern</h3><div class="where">NSP Chief Engineer Office, Guntur, India</div></div><ul><li>Conducted field surveys and inspections of Nagarjuna Sagar Project irrigation canals and water infrastructure.</li><li>Prepared technical reports on field findings to support infrastructure planning.</li><li>Government of Andhra Pradesh, Water Resources Department; performance rated "Good".</li></ul><div class="strip"><svg viewBox="0 -18 1000 190" role="img" aria-label="Typical canal cross-section with level and staff"><path d="M0 45H150L240 128H520L610 45H1000V170H0Z" fill="url(#fill)"/><path d="M185 77H575L520 128H240Z" fill="var(--water)"/><path d="M185 77H575" stroke="#4fb3d9" stroke-width="3"/><path d="M150 45L240 128H520L610 45" stroke="#cfd3d6" stroke-width="6" fill="none"/><path d="M0 45H150M610 45H1000" stroke="#cfd3d6" stroke-width="3"/><g stroke="#aaa" stroke-width="1.5"><path d="M240 142H520M240 136V148M520 136V148"/></g><text x="380" y="162" text-anchor="middle">BED WIDTH</text><text x="380" y="108" text-anchor="middle">CANAL</text><text x="380" y="66" text-anchor="middle">FREEBOARD</text><path d="M700 45L715 12L730 45M715 12V45" stroke="#cfd3d6" stroke-width="3"/><rect x="702" y="0" width="28" height="12" rx="3" fill="#d4ff5a"/><path d="M730 6H903" stroke="#ff6a4d" stroke-width="2" stroke-dasharray="6 6"/><rect x="904" y="-14" width="10" height="59" fill="#fff"/><path d="M904 -6H914M904 6H914M904 18H914M904 30H914" stroke="#d8402a" stroke-width="4"/><text x="700" y="72">LEVEL</text><text x="909" y="72" text-anchor="middle">STAFF</text></svg><small>Typical drawing for illustration, not project work.</small></div></div>
+ </div>
+</section>
+
+<section id="skills">
+ <div class="sec-head reveal">
+  <div><div class="sta">STA 5+00 · Sheet 6 of 7</div><h2 style="margin-top:14px">Skills</h2></div>
+  <p>Where I used each skill is in parentheses.</p>
+ </div>
+ <div class="log reveal"><div class="lh"><span>Depth</span><span>Layer</span><span>Boring log SHP-1 · Skills</span></div><div class="lr"><span class="dp">0 ft</span><span class="gl p1"><i>GRAVEL</i></span><div><h3>Field &amp; construction</h3><p>Field surveys and canal inspections (Nagarjuna Sagar Project); concrete materials and quality control (Jaya Hume Pipes); technical reporting (both internships)</p></div></div><div class="lr"><span class="dp">5 ft</span><span class="gl p2"><i>SAND</i></span><div><h3>Transportation &amp; planning</h3><p>Traffic management and control, transit planning, airport planning and design (graduate coursework); Complete Streets and public engagement planning (MA-38 project)</p></div></div><div class="lr"><span class="dp">10 ft</span><span class="gl p3"><i>SILT</i></span><div><h3>Software &amp; data</h3><p>ArcGIS Pro: mapping, spatial analysis and location-allocation (GIS project); GTFS transit data (bus lane project); AIMSUN Next: traffic modeling (coursework); Revit: 3D models and drawings (SkillDzire); Excel: crash and census data (MA-38 project)</p></div></div><div class="lr"><span class="dp">15 ft</span><span class="gl p4"><i>CLAY</i></span><div><h3>Relevant coursework</h3><p>Urban Transportation Planning; Traffic Management and Control; Transit Planning, Design &amp; Operations; GIS Applications in Civil &amp; Environmental Engineering; Airport Planning &amp; Design</p></div></div><div class="lr"><span class="dp">20 ft</span><span class="gl p5"><i>ROCK</i></span><div><h3>Reports &amp; tools</h3><p>Microsoft Word, PowerPoint and Outlook (project reports and presentations); English and Telugu</p></div></div></div>
+ <div class="certs reveal">
+  <div><b>Revit Architecture</b><span>SkillDzire · AICTE-approved internship program · Jul 2024</span></div>
+  <div><b>AutoCAD Comprehensive Training</b><span>TutorialsPoint</span></div>
+  <div><b>Air Pollution and Control</b><span>NPTEL</span></div>
+  <div><b>Public Speaking</b><span>NPTEL</span></div>
+  <div><b>Psychology of Stress, Health and Well-being</b><span>NPTEL</span></div>
+ </div>
+ <div class="edu2 reveal"><div class="edu">
+  <div><b>R.V.R. &amp; J.C. College of Engineering</b>B.Tech in Civil Engineering<br><span>Guntur, India · May 2025</span></div>
+  <div><b>University of Massachusetts Lowell</b>M.S. Civil &amp; Environmental Engineering (Transportation)<br><span>GPA 3.8 / 4.0 · Expected December 2027</span></div>
+ </div><svg class="ebridge" viewBox="0 0 1200 210" aria-hidden="true"><path d="M0 14H1200" stroke="#cfd9e4" stroke-width="14"/><path d="M0 14H1200" stroke="#0a2c55" stroke-width="2" stroke-dasharray="22 16"/><path d="M60 150Q315 -88 570 150M630 150Q885 -88 1140 150" stroke="#cfd9e4" stroke-width="7" fill="none"/><path d="M111 22V107M162 22V74M213 22V50M264 22V36M315 22V31M366 22V36M417 22V50M468 22V74M519 22V107M681 22V107M732 22V74M783 22V50M834 22V36M885 22V31M936 22V36M987 22V50M1038 22V74M1089 22V107" stroke="#8fa9c6" stroke-width="3"/><path d="M0 22H60V160H0ZM570 22H630V190H570ZM1140 22H1200V160H1140Z" fill="#8d9296"/><path class="wave" d="M-40 176q10 -8 20 0t20 0q10 -8 20 0t20 0q10 -8 20 0t20 0q10 -8 20 0t20 0q10 -8 20 0t20 0q10 -8 20 0t20 0q10 -8 20 0t20 0q10 -8 20 0t20 0q10 -8 20 0t20 0q10 -8 20 0t20 0q10 -8 20 0t20 0q10 -8 20 0t20 0q10 -8 20 0t20 0q10 -8 20 0t20 0q10 -8 20 0t20 0q10 -8 20 0t20 0q10 -8 20 0t20 0q10 -8 20 0t20 0q10 -8 20 0t20 0q10 -8 20 0t20 0q10 -8 20 0t20 0q10 -8 20 0t20 0q10 -8 20 0t20 0q10 -8 20 0t20 0q10 -8 20 0t20 0q10 -8 20 0t20 0q10 -8 20 0t20 0q10 -8 20 0t20 0q10 -8 20 0t20 0q10 -8 20 0t20 0q10 -8 20 0t20 0q10 -8 20 0t20 0" stroke="#6fd0f5" stroke-width="4" fill="none"/><g><text x="315" y="112" text-anchor="middle">SPAN 1 · 2021–2025</text><text x="885" y="112" text-anchor="middle">SPAN 2 · 2026–2027</text></g></svg></div>
+</section>
+
+<div class="infra i-truss" role="img" aria-label="Steel truss bridge with a passing truck"><svg viewBox="0 0 1600 150" preserveAspectRatio="xMidYMid slice"><path d="M150 28H1450M0 98H1600" stroke="#cfd9e4" stroke-width="6"/><path d="M100 96L150 28L200 96M200 96L250 28L300 96M300 96L350 28L400 96M400 96L450 28L500 96M500 96L550 28L600 96M600 96L650 28L700 96M700 96L750 28L800 96M800 96L850 28L900 96M900 96L950 28L1000 96M1000 96L1050 28L1100 96M1100 96L1150 28L1200 96M1200 96L1250 28L1300 96M1300 96L1350 28L1400 96M1400 96L1450 28L1500 96" stroke="#cfd9e4" stroke-width="3.5" fill="none"/><path d="M100 101V150M800 101V150M1500 101V150" stroke="#8d9296" stroke-width="26"/><circle cx="100" cy="97" r="5" fill="#d4ff5a"/><circle cx="200" cy="97" r="5" fill="#d4ff5a"/><circle cx="300" cy="97" r="5" fill="#d4ff5a"/><circle cx="400" cy="97" r="5" fill="#d4ff5a"/><circle cx="500" cy="97" r="5" fill="#d4ff5a"/><circle cx="600" cy="97" r="5" fill="#d4ff5a"/><circle cx="700" cy="97" r="5" fill="#d4ff5a"/><circle cx="800" cy="97" r="5" fill="#d4ff5a"/><circle cx="900" cy="97" r="5" fill="#d4ff5a"/><circle cx="1000" cy="97" r="5" fill="#d4ff5a"/><circle cx="1100" cy="97" r="5" fill="#d4ff5a"/><circle cx="1200" cy="97" r="5" fill="#d4ff5a"/><circle cx="1300" cy="97" r="5" fill="#d4ff5a"/><circle cx="1400" cy="97" r="5" fill="#d4ff5a"/><circle cx="1500" cy="97" r="5" fill="#d4ff5a"/><g class="truck"><path d="M0 88V60H96V88Z" fill="#d4ff5a"/><path d="M100 88V66H118L130 78V88Z" fill="#ff8a3d"/><circle cx="20" cy="89" r="7" fill="#0a2c55" stroke="#fff" stroke-width="3"/><circle cx="78" cy="89" r="7" fill="#0a2c55" stroke="#fff" stroke-width="3"/><circle cx="116" cy="89" r="7" fill="#0a2c55" stroke="#fff" stroke-width="3"/></g></svg></div>
+<section id="contact">
+ <div class="sta reveal">STA 6+00 · Sheet 7 of 7 · End of project</div>
+ <h2 class="talk reveal" style="margin-top:18px">Let's<br>talk</h2>
+ <div class="gantry reveal"><div class="beam" aria-hidden="true"></div><div class="signs">
+  <a class="sign" href="mailto:sujayharsha2408@gmail.com"><i>Exit 1</i><b>Email</b><span>sujayharsha2408@gmail.com</span><u>↓</u></a>
+  <a class="sign" href="https://www.linkedin.com/in/sujayharsha-pamulapati" target="_blank" rel="noopener"><i>Exit 2</i><b>LinkedIn</b><span>sujayharsha-pamulapati</span><u>↗</u></a>
+  <button class="sign" type="button" data-resume><i>Exit 3</i><b>Resume</b><span>View or download</span><u>↓</u></button>
+ </div></div>
+ <div class="cgrid">
+  <div class="reveal">
+   <p style="margin:0 0 20px;font-size:19px;font-weight:500;max-width:38ch">I'm looking for Summer 2027 internships and co-ops in civil, construction, heavy civil and transportation engineering. I'm happy to share full reports for any project.</p>
+   <p style="margin:0;color:var(--soft)">Based in Lowell, Massachusetts</p>
+  </div>
+  <form id="cform" class="reveal" novalidate>
+   <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_KEY">
+   <input type="hidden" name="subject" value="New message from your portfolio">
+   <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off">
+   <label>Your name<input name="name" required autocomplete="name"></label>
+   <label>Your email<input name="email" type="email" required autocomplete="email"></label>
+   <label>Message<textarea name="message" required></textarea></label>
+   <div><button class="btn solid" type="submit">Send message →</button></div>
+   <p id="fmsg" role="status"></p>
+  </form>
+ </div>
+</section>
+</main>
+<footer class="tblock">
+ <div><span>Project</span>Engineering portfolio</div>
+ <div><span>Drawn by</span>S. H. Pamulapati</div>
+ <div><span>Location</span>Lowell, MA</div>
+ <div><span>Date</span>Dec 2026</div>
+ <div><span>Scale</span>N.T.S.</div>
+ <div><span>Sheet</span>7 of 7</div>
+ <p>© 2026 Sujay Harsha Pamulapati. Project figures are from my course work at UMass Lowell; team projects credit all members.</p>
+</footer>
+
+<div id="view" role="dialog" aria-modal="true" aria-labelledby="vtitle">
+ <div class="vbar"><button id="vclose">← Back</button><div class="c" id="vcount"></div><button class="r" id="vnext">Next →</button></div>
+ <div class="vbody" id="vbody"></div>
+</div>
+<div id="rv" role="dialog" aria-modal="true" aria-label="Resume" hidden>
+ <div class="rv-bar"><button type="button" id="rvClose">← Back</button><a class="btn solid" href="Sujayharsha_Pamulapati_Resume.pdf" download>Download PDF ↓</a></div>
+ <img src="img/resume.png" loading="lazy" alt="Resume of Sujayharsha Pamulapati. The same details are on this page under Projects, Experience and Skills, and in the PDF.">
+</div>
+<div id="zoom"><img alt=""></div>
+
+<script>
+const P=[
+{id:'gis',title:'New subway station siting, Greater Boston',short:'GIS · Station siting',course:'CIVE 5760 GIS Applications in Civil & Environmental Engineering · Fall 2026',team:'Team of five',
+ imgs:[['img/gis-allocation.jpg','Top 5 proposed stations: Brighton, Winthrop, South Boston, Dorchester and Somerville'],['img/gis-suitability.jpg','Suitability surface: population, jobs, distance to stations, no-car households, EJ areas and land use']],
+ text:['Team project using ArcGIS Pro to identify and evaluate candidate locations for new subway stations in Greater Boston, aiming to bring more transit-dependent residents and jobs within a 10-minute walk of the MBTA subway.','My part: I performed the location-allocation analysis and the final accessibility evaluation of the proposed station sites.'],
+ res:[['+20,127','more residents within a 10-minute walk'],['52%','of them in Environmental Justice areas'],['+8,108','more jobs within a 10-minute walk'],['5 of 22','candidate sites selected']],
+ tags:['ArcGIS Pro','Network Analyst','Location-Allocation','Weighted overlay','Census / ACS data']},
+{id:'jfk',title:'JFK Airport perimeter & insider threat security plan',short:'Airport security planning',course:'CIVE 5470 Airport Planning & Design · Fall 2026',team:'Individual project',
+ imgs:[['img/jfk-s1.jpg','S-1 Perimeter segments and priority zones'],['img/jfk-s2.jpg','S-2 Typical water-side and land-side fence sections'],['img/jfk-s3.jpg','S-3 Hardened vehicle gate and employee entry'],['img/jfk-s4.jpg','S-4 Insider threat controls']],
+ text:['A planning study of JFK\'s perimeter and insider-threat risks, using only public information. Every breach I found since 2009 came from Jamaica Bay, and the runways sit only a few hundred feet from the water, so detection has to start offshore.','I assessed perimeter and insider-threat vulnerabilities using public data, risk scoring and CARVER screening, then recommended seven layered security improvements with conceptual design sheets and a planning-level cost estimate.'],
+ res:[['7','threat scenarios rated'],['7','recommendations, plus 4 new ideas'],['4','conceptual design sheets'],['$30–60M','planning-level cost (my estimate)']],
+ tags:['FAA & TSA guidance','Risk analysis','CARVER','Conceptual design','Cost estimating']},
+{id:'fta',title:'Tremont St. / Columbus Ave. bus lanes',short:'Transit · FTA grant proposal',course:'CIVE 5450 Transit Planning, Design & Operations · Fall 2026',team:'Individual project',
+ imgs:[],
+ text:['For my transit planning class, I wrote a full FTA Small Starts grant proposal for Phase 2 of the Tremont Street and Columbus Avenue bus lanes in Boston.','Buses there share lanes with cars and often arrive in groups. I studied speed, crashes and ridership, compared design options, and recommended a $29.0 million hybrid of center and curbside bus lanes.'],
+ resLabel:'Results (my estimates)',
+ res:[['3.5 min','saved per bus trip at peak (10.4 to 6.9 minutes)'],['1,190','rider-hours saved every weekday'],['3.5','benefit-cost ratio over 20 years'],['$29.0M','capital cost, with $8.7M requested from FTA'],['118','crashes analyzed, 2021 to 2025']],
+ tags:['FTA Small Starts','Bus rapid transit','Crash analysis','GTFS','Benefit-cost analysis','Cost estimating']}
+,{id:'ma38',title:'MA-38 corridor improvement & public engagement plan',short:'Traffic safety · Complete Streets',course:'CIVE 5400 Urban Transportation Planning · Spring 2026',team:'Team of two',
+ imgs:[['img/ma38-crashes.jpg','Crash locations by severity along MA-38'],['img/ma38-corridor.jpg','The 1.5-mile study corridor, Lowell to Dracut'],['img/ma38-section.jpg','Concept Complete Streets cross-section']],
+ text:['A planning study of 1.5 miles of MA-38 (Bridge Street to Lakeview Avenue) in Lowell and Dracut, using public crash and census data.','We analyzed public crash and census data to plan Complete Streets safety upgrades, identified review and funding partners (MassDOT, FHWA, NMCOG, LRTA), and planned multilingual public outreach.'],
+ res:[['314','crashes reviewed (MassDOT IMPACT)'],['103','angle crashes at intersections'],['82','rear-end crashes near bus stops'],['18,500','vehicles per day'],['$9.85M','proposed budget']],
+ tags:['Crash analysis','Complete Streets','Excel','Grant funding','Public engagement']}
+];
+const X={"gis": {"fig": [["gis-study", "Set the study area", "I chose the 22 cities and towns of the MAPC Inner Core: 579 km² and 1,846,055 residents. Everyone on the team used this boundary.", "Sujay"], ["gis-geodatabase", "Built one shared geodatabase", "I collected, clipped and checked the data in ArcGIS Pro. The census blocks add up to the same population as the towns.", "Sujay"], ["gis-density", "Checked where people live", "Somerville, Chelsea and Cambridge are the densest, with more than 6,000 people per square kilometer.", "Sujay"], ["gis-suitability", "Scored every location", "A weighted overlay of population, jobs, distance to stations, no-car households, Environmental Justice areas and land use gave 22 candidate sites.", "Sujay and one teammate"], ["gis-allocation", "Picked the best five", "Location-Allocation (Maximize Coverage) chose Brighton, Winthrop, South Boston, Dorchester and Somerville.", "Sujay and one teammate"], ["gis-top5", "Tested the answer", "We ran the model with 3, 5 and 8 stations. Each extra station adds fewer new people.", "Sujay and one teammate"], ["gis-findings", "What it means", "Five new stations put 20,127 more residents and 8,108 more jobs within a 10-minute walk.", "Team of five"]], "gain": ["Building and checking a clean geodatabase before starting any analysis", "Using Network Analyst and Location-Allocation on a real street network", "Testing a result with different inputs instead of trusting the first answer", "Splitting work in a team of five and joining it into one report"]}, "jfk": {"fig": [["jfk-timeline", "Studied what happened before", "I built a timeline of public events. Every breach I found since 2009 came from the water side.", "Sujay"], ["jfk-risk", "Scored the risks", "I rated seven scenarios with Risk = Threat × Vulnerability × Consequence. Insider risks scored as high as outside ones.", "Sujay"], ["jfk-s1", "Sheet S-1: perimeter plan", "I divided the perimeter into segments and marked the Jamaica Bay side as the first priority.", "Sujay"], ["jfk-s2", "Sheet S-2: fence sections", "Typical sections for the water side and the land side, with clear zones and a patrol road.", "Sujay"], ["jfk-s3", "Sheet S-3: gate and employee entry", "Step-by-step checks for vehicles and for staff entering secure areas.", "Sujay"], ["jfk-s4", "Sheet S-4: insider controls", "Controls that follow a badge from hiring to leaving.", "Sujay"], ["jfk-cost", "Estimated the cost", "Cost ranges for each improvement, based on assumptions I listed in the report.", "Sujay"]], "gain": ["Ranking problems by risk before proposing solutions", "Reading FAA, TSA and ICAO guidance and turning it into design criteria", "Drawing concept sheets with plans, sections and title blocks", "Making a planning-level estimate and stating the assumptions behind it"]}, "fta": {"fig": [["fta-map", "Defined the corridor", "1.14 miles from Jackson Square to Ruggles, shared by nine MBTA bus routes and about 26,300 bus riders a day (my 2026 estimate).", "Sujay"], ["fta-phase1", "Learned from Phase 1", "New England's first center-running bus lanes opened just south of my corridor in 2021. I used their results to plan Phase 2.", "Photo: MBTA, public domain"], ["fta-crashes", "Mapped the crashes", "I filtered five years of MassDOT data to 118 crashes within 40 meters of the street: 70 people injured and 2 pedestrians killed.", "Sujay"], ["fta-hotspots", "Found the worst intersections", "Seven intersections have 86% of the crashes. Roxbury Crossing has the most, with 19.", "Sujay"], ["fta-options", "Drew the options", "I compared No-Build with center lanes, curbside lanes and a hybrid of both.", "Sujay"], ["fta-compare", "Compared them with numbers", "The hybrid saves the most rider time for each million dollars spent.", "Sujay"], ["fta-plan", "Recommended the hybrid", "Curbside lanes on Columbus Avenue, center lanes with island platforms on Tremont Street, and signal priority for buses.", "Sujay"], ["fta-gtfs", "Built the bus schedule data", "I made a GTFS dataset for Route 22, the same file format that trip-planning apps read.", "Sujay"], ["fta-cost", "Estimated the cost", "$29.0 million, split into FTA Standard Cost Categories.", "Sujay"], ["fta-bca", "Checked that it is worth it", "About $3.50 in benefits for every $1. The ratio is still 2.1 if the time savings are cut in half.", "Sujay"]], "gain": ["How the purpose, options, cost, ridership and ratings in a federal grant proposal depend on each other", "Comparing street design options with the same set of measures", "Building a GTFS dataset with its seven required files", "Running a benefit-cost analysis and testing it with weaker assumptions"]}, "ma38": {"fig": [["ma38-corridor", "Defined the corridor", "1.5 miles of MA-38, from Bridge Street in Lowell to Dracut, carrying about 18,500 vehicles a day.", "Team of two"], ["ma38-crashes", "Mapped the crashes", "314 crashes by severity: 222 property damage only, 67 injury, 2 fatal and 23 unknown or not recorded.", "Team of two"], ["ma38-types", "Found the main crash types", "Angle crashes gather at intersections. Rear-end crashes happen near bus stops.", "Team of two"], ["ma38-ej", "Looked at who lives there", "Most of the corridor runs through Environmental Justice block groups. Map: MassGIS.", "Team of two"], ["ma38-traffic", "Looked ahead to 2040", "With 1% growth a year and no changes, traffic reaches about 21,700 vehicles a day.", "Team of two"], ["ma38-section", "Proposed a safer street", "A Complete Streets concept with sidewalks, bike lanes and two travel lanes.", "Team of two"], ["ma38-budget", "Built a budget", "A $9.85 million concept budget. Paving and signals are the two largest items.", "Team of two"], ["ma38-outreach", "Planned public engagement", "A six-month plan with translated materials, workshops and a public hearing.", "Team of two"]], "gain": ["Turning raw MassDOT crash data into a clear safety problem", "Matching each crash type to a street design or signal treatment", "Linking a concept budget to funding programs such as SS4A and the TIP", "Planning outreach that includes people without cars and non-English speakers"]}};
+P.forEach(p=>{p.fig=X[p.id].fig.map(f=>({src:`img/${f[0]}.jpg`,t:f[1],d:f[2],by:f[3]}));p.gain=X[p.id].gain});
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+/* gate */
+const gate=$('#gate'),words=['Civil','Roads','Concrete','Transit','Site work','Safety','GIS'];let wi=0;
+let seen=false;try{seen=sessionStorage.getItem('gate')==='1'}catch(e){}
+if(seen||location.hash.startsWith('#p/'))gate.remove();
+else{
+ const t=setInterval(()=>{wi=(wi+1)%words.length;$('#cycle').textContent=words[wi]},1100);
+ const open=()=>{if(gate.classList.contains('go'))return;clearInterval(t);gate.classList.add('go','gone');try{sessionStorage.setItem('gate','1')}catch(e){}setTimeout(()=>gate.remove(),1200)};
+ gate.addEventListener('click',open);gate.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' ')open()});
+ addEventListener('wheel',open,{once:true,passive:true});addEventListener('touchmove',open,{once:true,passive:true});
+ gate.focus();
+}
+
+/* project list */
+const PIC={gis:4,jfk:2,ma38:1,fta:2};
+const MINI='<svg viewBox="0 0 320 150" aria-hidden="true"><path d="M30 80H290" stroke="#d4ff5a" stroke-width="12"/><path d="M30 80H290" stroke="var(--bg)" stroke-width="3" stroke-dasharray="14 12"/><g fill="var(--bg)" stroke="#fff" stroke-width="5"><circle cx="30" cy="80" r="13"/><circle cx="160" cy="80" r="13"/><circle cx="290" cy="80" r="13"/></g><g fill="#fff" font-family="Archivo,sans-serif" font-weight="800" font-size="14"><text x="16" y="120">JACKSON SQ</text><text x="304" y="120" text-anchor="end">RUGGLES</text></g></svg>';
+$('#plist').innerHTML=P.map((p,i)=>`<button class="prow reveal" data-i="${i}"><span class="no"><i>${i+1}</i><i>P-10${i+1}</i></span><span><h3>${esc(p.title)}</h3><span class="course">${esc(p.course)}</span></span><span class="pics">${p.fig.length?[...new Set([PIC[p.id],...p.fig.map((_,k)=>k)])].slice(0,4).map(k=>`<img src="${p.fig[k].src}" alt="" loading="lazy">`).join(''):MINI}</span></button>`).join('');
+document.querySelectorAll('.prow').forEach(b=>{
+ const p=P[b.dataset.i];
+ b.addEventListener('click',()=>openP(+b.dataset.i));
+});
+
+/* project view */
+const view=$('#view');let cur=0,lastFocus=null;
+function routeSVG(){return `<div class="route"><svg viewBox="0 0 900 300" role="img" aria-label="Schematic of the Columbus Avenue bus lane corridor: Phase 1 from Walnut Avenue to Jackson Square, and Phase 2 from Jackson Square through Roxbury Crossing to Ruggles">
+<text x="40" y="40" fill="#9a9a9a" font-family="Inter,sans-serif" font-weight="600" font-size="15" letter-spacing="3">COLUMBUS AVE / TREMONT ST · BOSTON</text>
+<line x1="70" y1="160" x2="250" y2="160" stroke="var(--ln3)" stroke-width="12" stroke-linecap="round"/>
+<line x1="250" y1="160" x2="830" y2="160" stroke="#d4ff5a" stroke-width="14" stroke-linecap="round"/>
+<line x1="250" y1="160" x2="830" y2="160" stroke="var(--bg)" stroke-width="3" stroke-dasharray="24 20"/>
+<g font-family="Archivo,Inter,sans-serif" font-weight="800" text-anchor="middle">
+<circle cx="70" cy="160" r="12" fill="var(--bg)" stroke="#777" stroke-width="5"/><text x="70" y="215" fill="#9a9a9a" font-size="18">WALNUT AVE</text>
+<circle cx="250" cy="160" r="20" fill="var(--bg)" stroke="#fff" stroke-width="6"/><text x="250" y="222" fill="#fff" font-size="24">JACKSON SQ</text>
+<circle cx="540" cy="160" r="20" fill="var(--bg)" stroke="#fff" stroke-width="6"/><text x="540" y="222" fill="#fff" font-size="24">ROXBURY CROSSING</text>
+<circle cx="830" cy="160" r="20" fill="var(--bg)" stroke="#fff" stroke-width="6"/><text x="830" y="222" fill="#fff" font-size="24">RUGGLES</text>
+<text x="160" y="125" fill="#9a9a9a" font-size="16">PHASE 1 · 2021</text>
+<text x="540" y="115" fill="#d4ff5a" font-size="22">PHASE 2 · MY PROPOSAL</text>
+</g>
+<text x="40" y="275" fill="#9a9a9a" font-family="Inter,sans-serif" font-size="14">Routes 15 · 22 · 23 · 28 · 66 and others</text>
+</svg><p class="note" style="margin:14px 0 0">Schematic diagram, not to scale. Based on public City of Boston and MBTA project information.</p></div>`}
+function render(i){
+ const p=P[i],n=p.fig.length;cur=i;$('#vcount').textContent=`0${i+1} / 0${P.length}`;
+ const strip=n?`<div class="thumbs">${p.fig.map((m,k)=>`<button data-k="${k}" aria-label="Step ${k+1}: ${esc(m.t)}" style="background-image:url(${m.src})"><span>${k+1}</span></button>`).join('')}</div>`:'';
+ const media=n?`<h3 class="vsub">What I did, step by step</h3><div class="stage"><div class="simg"><img id="vimg" alt=""></div><div class="tb"><div class="tb-t"><span id="fno"></span><b id="fti"></b><p id="fde"></p></div><div><span>Made by</span><b id="fby"></b></div><div><span>Sheet</span><b id="fsh"></b></div><button class="btn solid" id="fnx" type="button"></button></div></div>${strip}`:routeSVG();
+ $('#vbody').innerHTML=`<div class="sta" style="margin-top:10px">${esc(p.short)}</div><h2 class="vtitle" id="vtitle">${esc(p.title)}</h2><div class="sta vcourse">${esc(p.course)}</div><div class="vnote">Academic project · desk study with public data · no site visits or client work</div>
+ <div class="vint">${p.text.map(t=>`<p>${esc(t)}</p>`).join('')}</div>${media}
+ <div class="cols"><div><h4>What I gained</h4><ol class="gain">${p.gain.map(g=>`<li>${esc(g)}</li>`).join('')}</ol></div>
+ <div><h4>${esc(p.resLabel||'Results')}</h4><ul>${p.res.map(r=>`<li><b>${esc(r[0])}</b>${esc(r[1])}</li>`).join('')}</ul></div></div>
+ <div class="tags">${p.tags.map(t=>`<span>${esc(t)}</span>`).join('')}</div>
+ <div class="credits"><span>${esc(p.course)}</span><span>${esc(p.team)}</span></div>`;
+ view.scrollTop=0;if(!n)return;
+ let f=0;const im=$('#vimg'),bs=[...view.querySelectorAll('.thumbs button')];
+ const set=k=>{f=k;const m=p.fig[k];im.src=m.src;im.alt=m.t+'. '+m.d;$('#fno').textContent=`Step ${k+1} of ${n}`;$('#fti').textContent=m.t;$('#fde').textContent=m.d;$('#fby').textContent=m.by;$('#fsh').textContent=`P-10${i+1}.${k+1}`;$('#fnx').textContent=k<n-1?'Next step →':'Start again ↺';bs.forEach((x,j)=>x.setAttribute('aria-current',j===k))};
+ bs.forEach(x=>x.onclick=()=>set(+x.dataset.k));$('#fnx').onclick=()=>set((f+1)%n);
+ im.onclick=()=>{$('#zoom img').src=im.src;$('#zoom img').alt=im.alt;$('#zoom').classList.add('on')};set(0);
+}
+function openP(i,push=true){lastFocus=document.activeElement;render(i);view.classList.add('open');document.body.style.overflow='hidden';if(push)history.pushState(null,'','#p/'+P[i].id);setTimeout(()=>$('#vclose').focus(),50)}
+function closeP(push=true){view.classList.remove('open');document.body.style.overflow='';if(push)history.pushState(null,'',location.pathname+'#projects');if(lastFocus)lastFocus.focus()}
+$('#vclose').onclick=()=>closeP();
+$('#vnext').onclick=()=>{render((cur+1)%P.length);history.replaceState(null,'','#p/'+P[cur].id)};
+document.querySelectorAll('[data-zoom]').forEach(b=>b.onclick=()=>{$('#zoom img').src=b.dataset.zoom;$('#zoom img').alt=b.dataset.alt;$('#zoom').classList.add('on')});
+$('#zoom').onclick=()=>$('#zoom').classList.remove('on');
+addEventListener('keydown',e=>{if($('#zoom').classList.contains('on')){if(e.key==='Escape')$('#zoom').classList.remove('on');return}if(!view.classList.contains('open'))return;if(e.key==='Escape')closeP();if(e.key==='ArrowRight')$('#vnext').click();if(e.key==='ArrowLeft'){render((cur-1+P.length)%P.length);history.replaceState(null,'','#p/'+P[cur].id)}});
+function fromHash(){const m=location.hash.match(/^#p\/(\w+)/);const i=m?P.findIndex(p=>p.id===m[1]):-1;if(i>=0)openP(i,false);else if(view.classList.contains('open'))closeP(false)}
+addEventListener('popstate',fromHash);fromHash();
+
+/* pavement section builds itself, one layer at a time, when it scrolls into view */
+(function(){
+ const btn=document.getElementById('layBtn');if(!btn)return;
+ const lyrs=[...document.querySelectorAll('.lyr')],items=[...document.querySelectorAll('.lay-list li')],cnt=document.getElementById('layCount');
+ const slow=matchMedia('(prefers-reduced-motion: reduce)').matches;let n=0,t=0;
+ function show(){
+  lyrs.forEach(g=>g.classList.toggle('on',+g.dataset.l<n));
+  items.forEach(li=>{li.classList.toggle('on',+li.dataset.l<n);li.classList.toggle('cur',+li.dataset.l===n-1)});
+  cnt.textContent=n<6?`${n} / 6 layers`:'Road complete';btn.style.visibility=n<6&&t?'hidden':'visible';
+ }
+ function next(){n++;t=n<6?setTimeout(next,1300):0;show()}
+ function play(){clearTimeout(t);n=0;if(slow){n=6;t=0;show();return}t=setTimeout(next,500);show()}
+ btn.textContent='Play again ↺';btn.addEventListener('click',play);
+ items.forEach(li=>li.addEventListener('click',e=>{if(e.target.tagName==='A')return;clearTimeout(t);t=0;n=+li.dataset.l+1;show()}));
+ show();btn.style.visibility='hidden';
+ const io=new IntersectionObserver(e=>{if(e[0].isIntersecting){io.disconnect();play()}},{threshold:.45});io.observe(document.getElementById('laySvg'));
+})();
+/* hero section drawing draws itself */
+document.querySelectorAll('.xsec path,.xsec circle').forEach((el,i)=>{el.setAttribute('pathLength','1');el.classList.add('draw');el.style.animationDelay=(0.3+i*0.12)+'s'});
+
+/* reveal */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+/* contact form: Web3Forms when a key is set, otherwise opens the visitor's email app */
+$('#cform').addEventListener('submit',async e=>{
+ e.preventDefault();const f=e.target,msg=$('#fmsg');
+ if(!f.name.value.trim()||!/^\S+@\S+\.\S+$/.test(f.email.value)||!f.message.value.trim()){msg.textContent='Please fill in your name, a valid email and a message.';return}
+ if(f.botcheck.checked)return;
+ const key=f.access_key.value;
+ if(key.startsWith('YOUR_')){location.href=`mailto:sujayharsha2408@gmail.com?subject=${encodeURIComponent('Portfolio message from '+f.name.value)}&body=${encodeURIComponent(f.message.value+'\n\n'+f.name.value+' ('+f.email.value+')')}`;msg.textContent='Opening your email app…';return}
+ msg.textContent='Sending…';
+ try{const r=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(Object.fromEntries(new FormData(f)))});
+  const j=await r.json();if(j.success){msg.textContent="Thanks! I'll reply within 1–2 days.";f.reset()}else throw 0}
+ catch(err){msg.textContent='Something went wrong. Please email me at sujayharsha2408@gmail.com.'}
+});
+
+/* ---------- resume viewer ---------- */
+(function(){const v=$('#rv');let from=null;
+ const close=()=>{v.hidden=true;document.body.style.overflow='';if(from)from.focus()};
+ document.querySelectorAll('[data-resume]').forEach(b=>b.addEventListener('click',()=>{from=b;v.hidden=false;v.scrollTop=0;document.body.style.overflow='hidden';$('#rvClose').focus()}));
+ $('#rvClose').onclick=close;addEventListener('keydown',e=>{if(e.key==='Escape'&&!v.hidden)close()})})();
+
+/* ---------- clickable city section ---------- */
+(function(){
+ const I=[
+  ['Bridge','Education','B.Tech in Civil Engineering (R.V.R. & J.C. College of Engineering), now M.S. Civil & Environmental Engineering at UMass Lowell, GPA 3.8.','#skills','See education'],
+  ['Steel frame','Revit Architecture Intern','Created 3D models, floor plans and drawings in Autodesk Revit at SkillDzire.','#experience','See experience'],
+  ['Survey','Site Engineering Intern','Field surveys and inspections of irrigation canals on the Nagarjuna Sagar Project.','#experience','See experience'],
+  ['RCC pipe','Production & Quality Engineering Intern','Monitored material quality and concrete mix design for RCC pipe at Jaya Hume Pipes.','#experience','See experience'],
+  ['Signal','MA-38 corridor plan','Course project: crash analysis and Complete Streets safety upgrades in Lowell and Dracut.','#p/ma38','Open project'],
+  ['Bus lane','Tremont St. / Columbus Ave. bus lanes','Course project: FTA Small Starts grant proposal with crash analysis, design options and a benefit-cost study.','#p/fta','Open project'],
+  ['Subway','New subway station siting','Course project: location-allocation analysis in ArcGIS Pro for Greater Boston.','#p/gis','Open project'],
+  ['Airport','JFK perimeter security plan','Course project: risk scoring, CARVER screening and four conceptual design sheets.','#p/jfk','Open project']];
+ const hs=[...document.querySelectorAll('.hot')],box=$('#sceneBox');let k=-1;
+ function show(i,scroll){k=i;const d=I[i];hs.forEach(h=>h.classList.toggle('sel',+h.dataset.k===i));
+  $('#siN').textContent=i+1;$('#siT').textContent=d[0]+': '+d[1];
+  $('#siP').innerHTML=esc(d[2])+` <a href="${d[3]}">${d[4]} →</a>`;$('#siB').textContent=i<7?'Next →':'Start again ↺';
+  if(scroll&&box.scrollWidth>box.clientWidth){const c=hs.find(h=>+h.dataset.k===i).querySelector('.b');box.scrollTo({left:c.cx.baseVal.value/1600*box.scrollWidth-box.clientWidth/2,behavior:'smooth'})}}
+ hs.forEach(h=>{h.setAttribute('role','button');h.setAttribute('tabindex','0');h.setAttribute('aria-label',I[h.dataset.k][0]+': '+I[h.dataset.k][1]);
+  h.addEventListener('click',()=>show(+h.dataset.k));h.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();show(+h.dataset.k)}})});
+ $('#siB').onclick=()=>show((k+1)%8,true);
+ box.scrollLeft=(box.scrollWidth-box.clientWidth)*.3;
+})();
+
+/* ---------- station readout ---------- */
+(function(){
+ const ids=['top','bring','layers','projects','experience','skills','contact'],el=ids.map(i=>document.getElementById(i));let q=false;
+ function upd(){q=false;const y=scrollY,end=document.documentElement.scrollHeight-innerHeight,t=el.map(e=>Math.min(e.offsetTop,end));let v=600;
+  for(let i=0;i<6;i++)if(y<t[i+1]){v=100*i+100*Math.max(0,y-t[i])/Math.max(1,t[i+1]-t[i]);break}
+  v=Math.round(v);$('#stabN').textContent=Math.floor(v/100)+'+'+String(v%100).padStart(2,'0');$('#stabP').style.width=v/6+'%'}
+ addEventListener('scroll',()=>{if(!q){q=true;requestAnimationFrame(upd)}},{passive:true});addEventListener('resize',upd);upd();
+})();
+
+</script>
+</body>
+</html>
